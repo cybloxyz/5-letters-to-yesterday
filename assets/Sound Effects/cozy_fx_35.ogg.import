@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://divhjpflevnte"
+path="res://.godot/imported/cozy_fx_35.ogg-35fe95149d00465a19a435057eb1b513.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/Sound Effects/cozy_fx_35.ogg"
+dest_files=["res://.godot/imported/cozy_fx_35.ogg-35fe95149d00465a19a435057eb1b513.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://8x1rbfd7ab8f"
+path="res://.godot/imported/gma.dialogue-7e7ab19121d1863432ba0febe68fe462.tres"
+
+[deps]
+
+source_file="res://dialogue/gma.dialogue"
+dest_files=["res://.godot/imported/gma.dialogue-7e7ab19121d1863432ba0febe68fe462.tres"]
+
+[params]
+
+defaults=true

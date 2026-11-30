@@ -1,0 +1,10 @@
+~ start
+Pommeline: woah..it smells good
+Pommeline: wait where is grandma..?
+- go outside
+	Pommeline: maybe i should go outside..
+	take the pie
+- try the pie
+	Pommeline: it must be yummy
+	take the pie
+=> END

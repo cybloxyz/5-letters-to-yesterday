@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://c8cur5p3tiitg"
+path="res://.godot/imported/grandma.dialogue-88277f0bb25e4e258db356324eb7b4f3.tres"
+
+[deps]
+
+source_file="res://dialogue/grandma.dialogue"
+dest_files=["res://.godot/imported/grandma.dialogue-88277f0bb25e4e258db356324eb7b4f3.tres"]
+
+[params]
+
+defaults=true

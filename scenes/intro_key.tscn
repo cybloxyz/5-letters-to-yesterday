@@ -1,0 +1,155 @@
+[gd_scene format=3 uid="uid://st5iohxysser"]
+
+[ext_resource type="Script" uid="uid://pu47djtou20g" path="res://scenes/key.gd" id="1_brs3p"]
+[ext_resource type="Texture2D" uid="uid://dk1a6lhlo8dpq" path="res://assets/Tak berjudul61_Dipulihkan_20261122082934.png" id="2_wy8tx"]
+[ext_resource type="LabelSettings" uid="uid://cs0u2x4bjks4h" path="res://augie.tres" id="3_brs3p"]
+[ext_resource type="AudioStream" uid="uid://bu3nxq807o3lx" path="res://assets/cozy_fx_24.ogg" id="5_jcln5"]
+
+[sub_resource type="Animation" id="Animation_jcln5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TakBerjudul61Dipulihkan20261122082934:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [0.863938]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TakBerjudul61Dipulihkan20261122082934:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0.15, 0.15)]
+}
+
+[sub_resource type="Animation" id="Animation_b4qnb"]
+resource_name = "rotate"
+length = 0.5
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("TakBerjudul61Dipulihkan20261122082934:rotation")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4333334),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [1.3596115, -0.1308997]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("TakBerjudul61Dipulihkan20261122082934:scale")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 0.44),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(0.05, 0.05), Vector2(0.15, 0.15)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6t41w"]
+_data = {
+&"RESET": SubResource("Animation_jcln5"),
+&"rotate": SubResource("Animation_b4qnb")
+}
+
+[sub_resource type="Gradient" id="Gradient_q8u5g"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_nfe3i"]
+gradient = SubResource("Gradient_q8u5g")
+width = 100
+height = 110
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[sub_resource type="Animation" id="Animation_3yb4m"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PointLight2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(926, 371.00003)]
+}
+
+[sub_resource type="Animation" id="Animation_78fmw"]
+resource_name = "fade"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("PointLight2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(294.00003, 350), Vector2(926, 371.00003)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_al7ac"]
+_data = {
+&"RESET": SubResource("Animation_3yb4m"),
+&"fade": SubResource("Animation_78fmw")
+}
+
+[node name="Key" type="Node2D" unique_id=766410947]
+script = ExtResource("1_brs3p")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=216630199]
+offset_right = 1191.0
+offset_bottom = 717.0
+color = Color(0, 0, 0, 1)
+
+[node name="TakBerjudul61Dipulihkan20261122082934" type="Sprite2D" parent="." unique_id=1698112726]
+position = Vector2(564.00006, 314)
+rotation = 0.863938
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("2_wy8tx")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1357145276]
+libraries/ = SubResource("AnimationLibrary_6t41w")
+
+[node name="Label" type="Label" parent="." unique_id=1826035302]
+offset_left = 564.0
+offset_top = 399.0
+offset_right = 860.0
+offset_bottom = 450.0
+text = "YOU GOT A KEY!"
+label_settings = ExtResource("3_brs3p")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=59259107]
+stream = ExtResource("5_jcln5")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1610168679]
+color = Color(0.5489626, 0.5489626, 0.54896253, 1)
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=1591517349]
+position = Vector2(926, 371.00003)
+scale = Vector2(2.070249, 4.0763645)
+energy = 0.5
+texture = SubResource("GradientTexture2D_nfe3i")
+texture_scale = 1.55
+
+[node name="AnimationPlayer2" type="AnimationPlayer" parent="." unique_id=2008573704]
+libraries/ = SubResource("AnimationLibrary_al7ac")

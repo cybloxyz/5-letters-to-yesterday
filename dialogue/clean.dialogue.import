@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://cb4hgsr4umnnw"
+path="res://.godot/imported/clean.dialogue-618e89336918683257cbc2240fe1e6f8.tres"
+
+[deps]
+
+source_file="res://dialogue/clean.dialogue"
+dest_files=["res://.godot/imported/clean.dialogue-618e89336918683257cbc2240fe1e6f8.tres"]
+
+[params]
+
+defaults=true

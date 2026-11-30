@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://bnpgbbgg4dt56"]
+
+[ext_resource type="Texture2D" uid="uid://c0ewnhr8j446t" path="res://assets/Cuplikan layar dari 2026-11-22 12-42-30.png" id="1_8nejy"]
+[ext_resource type="FontFile" uid="uid://bt5bvgx6kavjq" path="res://assets/fonts/augiepixel.ttf" id="2_gx0xj"]
+[ext_resource type="Texture2D" uid="uid://j3dtj6ikwd06" path="res://assets/DEMO_Cozy_UI_Pack_doboui/Buttons/Round/RoundButton2_white.png" id="3_vns2p"]
+[ext_resource type="Script" uid="uid://cc8wxgsfe1mwk" path="res://button.gd" id="4_i7mtl"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_pui1t"]
+font = ExtResource("2_gx0xj")
+font_size = 120
+
+[node name="MainMenu" type="Node2D" unique_id=43457373]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1426186]
+position = Vector2(559.50006, 403)
+scale = Vector2(2.1219513, 2.7770271)
+texture = ExtResource("1_8nejy")
+
+[node name="Label" type="Label" parent="." unique_id=1965583750]
+offset_left = 339.0
+offset_top = 129.0
+offset_right = 775.0
+offset_bottom = 245.0
+text = "5 LETTERS"
+label_settings = SubResource("LabelSettings_pui1t")
+
+[node name="Label3" type="Label" parent="." unique_id=501899096]
+offset_left = 300.0
+offset_top = 248.0
+offset_right = 818.0
+offset_bottom = 364.0
+text = "yesterday"
+label_settings = SubResource("LabelSettings_pui1t")
+
+[node name="Label2" type="Label" parent="." unique_id=628750523]
+offset_left = 670.0
+offset_top = 214.0
+offset_right = 728.0
+offset_bottom = 276.0
+theme_override_fonts/font = ExtResource("2_gx0xj")
+theme_override_font_sizes/font_size = 64
+text = "to"
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1077699051]
+custom_minimum_size = Vector2(80, 80)
+custom_maximum_size = Vector2(250, -1)
+offset_left = 431.0
+offset_top = 353.0
+offset_right = 681.0
+offset_bottom = 514.0
+texture_normal = ExtResource("3_vns2p")
+stretch_mode = 5
+script = ExtResource("4_i7mtl")
+target_scene = "uid://d12b7dltc6vb6"
+
+[node name="Label" type="Label" parent="TextureButton" unique_id=548527067]
+layout_mode = 0
+offset_left = 70.0
+offset_top = 51.0
+offset_right = 185.0
+offset_bottom = 102.0
+theme_override_colors/font_color = Color(0.12941177, 0.79607844, 0.8784314, 0.81960785)
+theme_override_fonts/font = ExtResource("2_gx0xj")
+theme_override_font_sizes/font_size = 52
+text = "START"

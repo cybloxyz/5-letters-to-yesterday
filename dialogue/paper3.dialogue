@@ -1,0 +1,11 @@
+~ kertas_1
+Catatan 1: Isi kertas ketiga...
+=> 
+
+~ kertas_2
+Catatan 2: Isi kertas keempat...
+=> END
+
+~ paper_terkumpul
+Karakter: Semua kertas sudah terbaca! Pintu keluar pasti sudah terbuka.
+=> END

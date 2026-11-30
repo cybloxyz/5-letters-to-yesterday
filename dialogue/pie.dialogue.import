@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://r5rfowti0tiv"
+path="res://.godot/imported/pie.dialogue-e59cfc071c326dffa3a0f106b8a0d545.tres"
+
+[deps]
+
+source_file="res://dialogue/pie.dialogue"
+dest_files=["res://.godot/imported/pie.dialogue-e59cfc071c326dffa3a0f106b8a0d545.tres"]
+
+[params]
+
+defaults=true

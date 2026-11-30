@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://rqlelp61iej"]
+
+[ext_resource type="AudioStream" uid="uid://dxg26u1rqf660" path="res://assets/Sound Effects/cozy_fx_5.ogg" id="1_nwkn3"]
+
+[node name="sfx_klik" type="Node2D" unique_id=352627513]
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1243816492]
+stream = ExtResource("1_nwkn3")
+autoplay = true

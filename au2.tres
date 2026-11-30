@@ -1,0 +1,8 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://87guh2bvr4nx"]
+
+[ext_resource type="FontFile" uid="uid://bt5bvgx6kavjq" path="res://assets/fonts/augiepixel.ttf" id="1_yctj1"]
+
+[resource]
+font = ExtResource("1_yctj1")
+font_size = 40
+font_color = Color(0.37147653, 0.15474147, 2.4065375e-08, 1)

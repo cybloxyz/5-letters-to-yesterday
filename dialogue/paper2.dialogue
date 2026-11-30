@@ -1,0 +1,23 @@
+~ start
+Pommeline: what paper is this?
+=> END
+
+~ kertas_1
+Catatan 1: Isi kertas pertama...
+=> END
+
+~ kertas_2
+Catatan 2: Isi kertas kedua...
+=> END
+
+~ kertas_3
+Catatan 3: Isi kertas ketiga...
+=> 
+
+~ kertas_4
+Catatan 4: Isi kertas keempat...
+=> END
+
+~ paper_terkumpul
+Karakter: Semua kertas sudah terbaca! Pintu keluar pasti sudah terbuka.
+=> END

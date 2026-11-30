@@ -1,0 +1,7 @@
+[gd_resource type="LabelSettings" format=3 uid="uid://cs0u2x4bjks4h"]
+
+[ext_resource type="FontFile" uid="uid://bt5bvgx6kavjq" path="res://assets/fonts/augiepixel.ttf" id="1_2ne0q"]
+
+[resource]
+font = ExtResource("1_2ne0q")
+font_size = 52

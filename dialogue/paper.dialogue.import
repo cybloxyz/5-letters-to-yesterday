@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://ck8iig0nidvb7"
+path="res://.godot/imported/paper.dialogue-906e8e9c0c7aa0987029efdb08328b97.tres"
+
+[deps]
+
+source_file="res://dialogue/paper.dialogue"
+dest_files=["res://.godot/imported/paper.dialogue-906e8e9c0c7aa0987029efdb08328b97.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://b50f6vc2nxi6k"]
+
+[ext_resource type="Script" uid="uid://c1vxno0ac434h" path="res://intro_2.gd" id="1_sgi5e"]
+[ext_resource type="Texture2D" uid="uid://bhxoqbtkrrd84" path="res://assets/Tak berjudul62_20261122085240.png" id="2_ruafn"]
+[ext_resource type="Texture2D" uid="uid://c3gdggja022ef" path="res://assets/Tak berjudul62_20261122085247.png" id="3_vcymj"]
+[ext_resource type="Texture2D" uid="uid://5hqmenhruvla" path="res://assets/Tak berjudul62_20261122085254.png" id="4_i8jvm"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pui1t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_ruafn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_vcymj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_i8jvm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ruafn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ruafn")
+}],
+"loop": 0,
+"name": &"cry",
+"speed": 3.0
+}]
+
+[sub_resource type="Animation" id="Animation_ueyot"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect3:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_ps16s"]
+resource_name = "fade-in"
+length = 3.0000000000000004
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect3:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.06666667, 1.6666666, 2.2333333, 2.97),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_i3pu1"]
+_data = {
+&"RESET": SubResource("Animation_ueyot"),
+&"fade-in": SubResource("Animation_ps16s")
+}
+
+[sub_resource type="Gradient" id="Gradient_sgi5e"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_sgi5e"]
+gradient = SubResource("Gradient_sgi5e")
+width = 100
+height = 110
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[node name="intro2" type="Node2D" unique_id=962555628]
+script = ExtResource("1_sgi5e")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1584125487]
+offset_right = 1163.0
+offset_bottom = 664.0
+color = Color(0.043039158, 0.04303915, 0.04303915, 1)
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=62500623]
+position = Vector2(571, 327)
+scale = Vector2(0.4, 0.4)
+sprite_frames = SubResource("SpriteFrames_pui1t")
+animation = &"cry"
+frame = 4
+frame_progress = 1.0
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=349562281]
+offset_right = 1166.0
+offset_bottom = 658.0
+color = Color(0, 0, 0, 0.25882354)
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=586869785]
+visible = false
+offset_right = 1171.0
+offset_bottom = 673.0
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1005653632]
+libraries/ = SubResource("AnimationLibrary_i3pu1")
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=352615725]
+color = Color(0, 0, 0, 1)
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=475842248]
+position = Vector2(555, 345)
+scale = Vector2(2.9017882, 3.4139616)
+energy = 1.1
+texture = SubResource("GradientTexture2D_sgi5e")
+texture_scale = 1.5

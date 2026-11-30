@@ -1,0 +1,291 @@
+[gd_scene format=3 uid="uid://c44s3tkyckmf1"]
+
+[ext_resource type="Script" uid="uid://ccybwherqkytm" path="res://recipe.gd" id="1_36pb1"]
+[ext_resource type="Texture2D" uid="uid://c0ewnhr8j446t" path="res://assets/Cuplikan layar dari 2026-11-22 12-42-30.png" id="2_ix7lq"]
+[ext_resource type="Texture2D" uid="uid://d3x2pi6mgq3qj" path="res://assets/DEMO_Cozy_UI_Pack_doboui/Buttons/Round/RoundButton1_white.png" id="3_q0ils"]
+[ext_resource type="Texture2D" uid="uid://c82687ev54h88" path="res://assets/20Free_icons/Apple_Icon.png" id="4_5fq61"]
+[ext_resource type="Texture2D" uid="uid://d0lgqeee2rn1v" path="res://assets/20Free_icons/Egg_Icon.png" id="5_jmvwi"]
+[ext_resource type="Texture2D" uid="uid://d0lbwf3aoaodr" path="res://assets/20Free_icons/Loaf_Icon.png" id="6_g7fck"]
+[ext_resource type="Texture2D" uid="uid://58jqr0xkyr0m" path="res://assets/20Free_icons/Wheat_Icon.png" id="7_qm5f1"]
+[ext_resource type="Texture2D" uid="uid://bi1580rwbws7a" path="res://assets/20Free_icons/Honey_Icon.png" id="8_g2yp2"]
+[ext_resource type="Texture2D" uid="uid://db5xaryrna3ki" path="res://assets/20Free_icons/BottleWater_Icon.png" id="9_uylml"]
+[ext_resource type="Texture2D" uid="uid://jbrl3xbqqsa" path="res://assets/20Free_icons/Blueberry_Icon.png" id="10_ku1fh"]
+[ext_resource type="Texture2D" uid="uid://cko5krxwl2rlu" path="res://assets/20Free_icons/Mushroom_Icon copy.png" id="11_ia3sn"]
+[ext_resource type="Texture2D" uid="uid://dwp06k6lymudw" path="res://assets/20Free_icons/Nut_Icon.png" id="12_glc0b"]
+[ext_resource type="Texture2D" uid="uid://b5qbi3tdsetwo" path="res://assets/DEMO_Cozy_UI_Pack_doboui/Containers/Containers/NoteContainerSimple.png" id="13_d7tpt"]
+[ext_resource type="LabelSettings" uid="uid://87guh2bvr4nx" path="res://au2.tres" id="14_36pb1"]
+[ext_resource type="FontFile" uid="uid://bt5bvgx6kavjq" path="res://assets/fonts/augiepixel.ttf" id="15_ix7lq"]
+
+[node name="recipe" type="Node2D" unique_id=1248956212]
+script = ExtResource("1_36pb1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1049190517]
+position = Vector2(578, 324)
+scale = Vector2(1.8959349, 2.195946)
+texture = ExtResource("2_ix7lq")
+
+[node name="Control" type="Control" parent="." unique_id=211100141]
+custom_minimum_size = Vector2(500, 300)
+custom_maximum_size = Vector2(415, 270)
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 41.0
+offset_top = 160.0
+offset_right = 456.0
+offset_bottom = 430.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Control" unique_id=616946737]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+offset_transform_enabled = true
+theme_override_constants/separation = 30
+
+[node name="TextureButton" type="TextureButton" parent="Control/VBoxContainer" unique_id=1402481538]
+custom_maximum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("3_q0ils")
+stretch_mode = 0
+metadata/ingredient_id = "apple"
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/VBoxContainer/TextureButton" unique_id=620668813]
+position = Vector2(59, 52.999996)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("4_5fq61")
+
+[node name="TextureButton3" type="TextureButton" parent="Control/VBoxContainer" unique_id=1345259872]
+custom_maximum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("3_q0ils")
+stretch_mode = 0
+metadata/ingredient_id = "egg"
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/VBoxContainer/TextureButton3" unique_id=1543588787]
+position = Vector2(57.000008, 52.000008)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("5_jmvwi")
+
+[node name="TextureButton2" type="TextureButton" parent="Control/VBoxContainer" unique_id=178769922]
+custom_maximum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("3_q0ils")
+stretch_mode = 0
+metadata/ingredient_id = "bread"
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/VBoxContainer/TextureButton2" unique_id=592226782]
+position = Vector2(61.000008, 49.000008)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("6_g7fck")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Control" unique_id=2058867955]
+layout_mode = 0
+offset_left = 149.0
+offset_top = -2.0
+offset_right = 393.0
+offset_bottom = 118.0
+theme_override_constants/separation = 25
+
+[node name="TextureButton4" type="TextureButton" parent="Control/HBoxContainer" unique_id=1886350314]
+custom_maximum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("3_q0ils")
+stretch_mode = 0
+metadata/ingredient_id = "wheat"
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/HBoxContainer/TextureButton4" unique_id=996825325]
+position = Vector2(60.000008, 49.000008)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("7_qm5f1")
+
+[node name="TextureButton2" type="TextureButton" parent="Control/HBoxContainer" unique_id=1004833396]
+custom_maximum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("3_q0ils")
+stretch_mode = 0
+metadata/ingredient_id = "honey"
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/HBoxContainer/TextureButton2" unique_id=2057427292]
+position = Vector2(61.000008, 56.000008)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("8_g2yp2")
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="Control" unique_id=215920018]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 148.0
+offset_right = 415.0
+offset_bottom = 268.0
+theme_override_constants/separation = 25
+
+[node name="TextureButton2" type="TextureButton" parent="Control/HBoxContainer2" unique_id=507547779]
+custom_maximum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("3_q0ils")
+stretch_mode = 0
+metadata/ingredient_id = "water"
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/HBoxContainer2/TextureButton2" unique_id=1777533130]
+position = Vector2(64.00001, 53.000008)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("9_uylml")
+
+[node name="TextureButton3" type="TextureButton" parent="Control/HBoxContainer2" unique_id=1449225801]
+custom_maximum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("3_q0ils")
+stretch_mode = 0
+metadata/ingredient_id = "berry"
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/HBoxContainer2/TextureButton3" unique_id=85306809]
+position = Vector2(62.000008, 51.000008)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("10_ku1fh")
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="Control" unique_id=771996482]
+layout_mode = 0
+offset_left = 150.0
+offset_top = 301.0
+offset_right = 415.0
+offset_bottom = 421.0
+theme_override_constants/separation = 25
+
+[node name="TextureButton2" type="TextureButton" parent="Control/HBoxContainer3" unique_id=1848850941]
+custom_maximum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("3_q0ils")
+stretch_mode = 0
+metadata/ingredient_id = "mushroom"
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/HBoxContainer3/TextureButton2" unique_id=122931381]
+position = Vector2(63.000008, 51.000008)
+scale = Vector2(0.16, 0.16)
+texture = ExtResource("11_ia3sn")
+
+[node name="TextureButton3" type="TextureButton" parent="Control/HBoxContainer3" unique_id=1083748420]
+custom_maximum_size = Vector2(120, 120)
+layout_mode = 2
+texture_normal = ExtResource("3_q0ils")
+stretch_mode = 0
+metadata/ingredient_id = "nut"
+
+[node name="Sprite2D" type="Sprite2D" parent="Control/HBoxContainer3/TextureButton3" unique_id=407969422]
+position = Vector2(62.000008, 51.000008)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("12_glc0b")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=818769592]
+offset_left = 501.0
+offset_top = 347.0
+offset_right = 1112.0
+offset_bottom = 593.0
+texture = ExtResource("13_d7tpt")
+expand_mode = 1
+flip_v = true
+
+[node name="TextureRect2" type="TextureRect" parent="." unique_id=232966160]
+offset_left = 501.0
+offset_top = 131.0
+offset_right = 1112.0
+offset_bottom = 365.0
+texture = ExtResource("13_d7tpt")
+expand_mode = 1
+
+[node name="Label" type="Label" parent="." unique_id=1252056008]
+offset_left = 685.0
+offset_top = 184.0
+offset_right = 956.0
+offset_bottom = 224.0
+text = "Apple Pie Recipe"
+label_settings = ExtResource("14_36pb1")
+
+[node name="Sprite2D7" type="Sprite2D" parent="." unique_id=480488889]
+position = Vector2(825.07996, 509.08)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("12_glc0b")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=392514000]
+position = Vector2(626.0801, 288.08)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("5_jmvwi")
+
+[node name="Sprite2D5" type="Sprite2D" parent="." unique_id=601700958]
+position = Vector2(625.08, 404.08002)
+scale = Vector2(0.18000002, 0.18000002)
+texture = ExtResource("4_5fq61")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=861844464]
+position = Vector2(627.08, 509.08)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("9_uylml")
+
+[node name="Sprite2D6" type="Sprite2D" parent="." unique_id=1584699237]
+position = Vector2(828.08, 287.08)
+scale = Vector2(0.18, 0.18)
+texture = ExtResource("8_g2yp2")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1411319127]
+position = Vector2(820.08, 396.08002)
+scale = Vector2(0.18000002, 0.18000002)
+texture = ExtResource("7_qm5f1")
+
+[node name="Label2" type="Label" parent="." unique_id=1057651069]
+offset_left = 686.08
+offset_top = 271.08002
+offset_right = 735.08
+offset_bottom = 322.08002
+text = "2x"
+label_settings = ExtResource("14_36pb1")
+
+[node name="Label3" type="Label" parent="." unique_id=1590258841]
+offset_left = 688.08
+offset_top = 385.08002
+offset_right = 737.08
+offset_bottom = 436.08002
+text = "5x"
+label_settings = ExtResource("14_36pb1")
+
+[node name="Label5" type="Label" parent="." unique_id=1360665794]
+offset_left = 884.08
+offset_top = 271.08002
+offset_right = 933.08
+offset_bottom = 322.08002
+text = "3x"
+label_settings = ExtResource("14_36pb1")
+
+[node name="Label6" type="Label" parent="." unique_id=1614898647]
+offset_left = 879.08
+offset_top = 384.08002
+offset_right = 928.08
+offset_bottom = 435.08002
+text = "3x"
+label_settings = ExtResource("14_36pb1")
+
+[node name="Label7" type="Label" parent="." unique_id=1895373518]
+offset_left = 883.08
+offset_top = 480.08002
+offset_right = 932.08
+offset_bottom = 531.08
+text = "1x"
+label_settings = ExtResource("14_36pb1")
+
+[node name="Label4" type="Label" parent="." unique_id=334650880]
+offset_left = 686.08
+offset_top = 491.08002
+offset_right = 735.08
+offset_bottom = 542.08
+text = "2x"
+label_settings = ExtResource("14_36pb1")
+
+[node name="try" type="Label" parent="." unique_id=1043331836]
+visible = false
+offset_left = 114.0
+offset_top = 63.0
+offset_right = 354.0
+offset_bottom = 121.0
+theme_override_fonts/font = ExtResource("15_ix7lq")
+theme_override_font_sizes/font_size = 60
+text = "TRY AGAIN"

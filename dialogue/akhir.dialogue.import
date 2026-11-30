@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://ckkt10f4w55a2"
+path="res://.godot/imported/akhir.dialogue-ec633c0889c1cd695d227268464528e9.tres"
+
+[deps]
+
+source_file="res://dialogue/akhir.dialogue"
+dest_files=["res://.godot/imported/akhir.dialogue-ec633c0889c1cd695d227268464528e9.tres"]
+
+[params]
+
+defaults=true

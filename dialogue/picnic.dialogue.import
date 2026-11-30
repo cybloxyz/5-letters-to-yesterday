@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://cne2ldlh8jpq2"
+path="res://.godot/imported/picnic.dialogue-fbc041c27fa0c9d4a25482883d464602.tres"
+
+[deps]
+
+source_file="res://dialogue/picnic.dialogue"
+dest_files=["res://.godot/imported/picnic.dialogue-fbc041c27fa0c9d4a25482883d464602.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://d12b7dltc6vb6"]
+
+[ext_resource type="Script" uid="uid://ce7ecfu63vy4l" path="res://intro.gd" id="1_sb8jg"]
+[ext_resource type="LabelSettings" uid="uid://cs0u2x4bjks4h" path="res://augie.tres" id="2_vltdc"]
+
+[sub_resource type="Animation" id="Animation_33sem"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect2:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_46ak0"]
+resource_name = "fade-in"
+length = 3.0000000000000004
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ColorRect2:color")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0.1, 1.5333333, 2.3, 2.9333334),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Color(0, 0, 0, 1), Color(0, 0, 0, 0), Color(0, 0, 0, 0), Color(0, 0, 0, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_iysgs"]
+_data = {
+&"RESET": SubResource("Animation_33sem"),
+&"fade-in": SubResource("Animation_46ak0")
+}
+
+[node name="intro" type="Node2D" unique_id=99436405]
+script = ExtResource("1_sb8jg")
+
+[node name="Button" type="Button" parent="." unique_id=118022706]
+offset_right = 8.0
+offset_bottom = 8.0
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1628736418]
+offset_right = 1154.0
+offset_bottom = 649.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=2113567212]
+offset_left = 423.0
+offset_top = 297.0
+offset_right = 709.0
+offset_bottom = 348.0
+size_flags_horizontal = 4
+text = "Hey, get up!.."
+label_settings = ExtResource("2_vltdc")
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=632730596]
+offset_right = 1168.0
+offset_bottom = 662.0
+color = Color(0, 0, 0, 1)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=423371125]
+libraries/ = SubResource("AnimationLibrary_iysgs")

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://gidl2tanr608"
+path="res://.godot/imported/pic2.dialogue-ad760f33a9927a1d1f1a8538944f9045.tres"
+
+[deps]
+
+source_file="res://dialogue/pic2.dialogue"
+dest_files=["res://.godot/imported/pic2.dialogue-ad760f33a9927a1d1f1a8538944f9045.tres"]
+
+[params]
+
+defaults=true

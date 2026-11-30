@@ -1,0 +1,19 @@
+[remap]
+
+importer="oggvorbisstr"
+type="AudioStreamOggVorbis"
+uid="uid://dx25dfpb8870t"
+path="res://.godot/imported/Ducks In A Pond.ogg-2f83ffa455c7fbcbc219ba3da73e3810.oggvorbisstr"
+
+[deps]
+
+source_file="res://assets/music/Ducks In A Pond.ogg"
+dest_files=["res://.godot/imported/Ducks In A Pond.ogg-2f83ffa455c7fbcbc219ba3da73e3810.oggvorbisstr"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

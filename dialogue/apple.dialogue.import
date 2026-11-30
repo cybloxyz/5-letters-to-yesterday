@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://d3a4axettkg5g"
+path="res://.godot/imported/apple.dialogue-0ec5b5a0a94c6a13baafc705b2af74ce.tres"
+
+[deps]
+
+source_file="res://dialogue/apple.dialogue"
+dest_files=["res://.godot/imported/apple.dialogue-0ec5b5a0a94c6a13baafc705b2af74ce.tres"]
+
+[params]
+
+defaults=true
