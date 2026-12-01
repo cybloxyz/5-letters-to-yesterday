@@ -203,6 +203,10 @@ func _on_ambil_area_entered(area: Area2D) -> void:
 		objek_di_dekat = area
 		label_interaksi.text = "[E] to Interact"
 		label_interaksi.visible = true
+	elif area.is_in_group("aim"):
+		objek_di_dekat = area
+		label_interaksi.text = "[E] to Interact"
+		label_interaksi.visible = false
 	elif area.is_in_group("NPC"):
 		objek_di_dekat = area
 		label_interaksi.text = "[E] to Talk"
@@ -214,13 +218,13 @@ func _on_ambil_area_exited(area: Area2D) -> void:
 		label_interaksi.visible = false
 
 # --- KONTROL LAMPU AREA GELAP ---
-func nyalakan_lampu(kekuatan: float = 1.2) -> void:
+func nyalakan_lampu(kekuatan: float = 0.5) -> void:
 	var tween = create_tween()
-	tween.tween_property(lampu_player, "energy", kekuatan, 0.3)
+	tween.tween_property(lampu_player, "energy", kekuatan, 0.2)
 
 func matikan_lampu() -> void:
 	var tween = create_tween()
-	tween.tween_property(lampu_player, "energy", 0.0, 0.3)
+	tween.tween_property(lampu_player, "energy", 0.0, 0.2)
 
 
 func _on_area_2d_area_entered(area: Area2D) -> void:

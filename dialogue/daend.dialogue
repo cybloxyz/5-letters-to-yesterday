@@ -1,4 +1,5 @@
 ~ start
 Pommeline: hey, get up..
-
+Pommeline: everything will be okay, trust me..
+do get_tree().call_group("minime", "mainkan_animasi", "default")
 => END

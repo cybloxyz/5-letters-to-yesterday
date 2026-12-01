@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://dmhm2rk38f5rl"
+path="res://.godot/imported/mom.dialogue-c53e4487371eeecc0948917e761e3510.tres"
+
+[deps]
+
+source_file="res://mom.dialogue"
+dest_files=["res://.godot/imported/mom.dialogue-c53e4487371eeecc0948917e761e3510.tres"]
+
+[params]
+
+defaults=true

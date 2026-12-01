@@ -9,18 +9,19 @@ script = ExtResource("1_g1y03")
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=776388313]
 custom_maximum_size = Vector2(90, 90)
-offset_left = 1022.0
-offset_top = 80.0
-offset_right = 1112.0
-offset_bottom = 170.0
+offset_left = 1024.0
+offset_top = 25.0
+offset_right = 1114.0
+offset_bottom = 115.0
 texture_normal = ExtResource("1_7axt1")
 stretch_mode = 0
 
 [node name="TextureButton2" type="TextureButton" parent="." unique_id=1039445992]
+visible = false
 custom_maximum_size = Vector2(65, 65)
-offset_left = 1040.0
-offset_top = 197.0
-offset_right = 1105.0
-offset_bottom = 262.0
+offset_left = 1042.0
+offset_top = 142.0
+offset_right = 1107.0
+offset_bottom = 207.0
 texture_normal = ExtResource("2_y5mtt")
 stretch_mode = 0

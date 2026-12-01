@@ -447,11 +447,11 @@ offset_bottom = 245.99998
 label_settings = SubResource("LabelSettings_pui1t")
 
 [node name="LampuPlayer" type="PointLight2D" parent="." unique_id=746234976]
-position = Vector2(172.8572, 404.2857)
+position = Vector2(185.71434, 402.85715)
 scale = Vector2(2.9017882, 3.4139616)
 energy = 0.0
 texture = SubResource("GradientTexture2D_o4126")
-texture_scale = 1.55
+texture_scale = 1.2
 
 [connection signal="area_entered" from="ambil" to="." method="_on_ambil_area_entered"]
 [connection signal="area_exited" from="ambil" to="." method="_on_ambil_area_exited"]

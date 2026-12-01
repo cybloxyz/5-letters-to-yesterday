@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://c5kth1243kc4b"]
+
+[node name="ending" type="Node2D" unique_id=1460372706]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=563841741]
+offset_right = 1171.0
+offset_bottom = 669.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="." unique_id=2071849935]
+offset_right = 40.0
+offset_bottom = 23.0

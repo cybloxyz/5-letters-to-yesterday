@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://drjwvlbyppndw"
+path="res://.godot/imported/dad.dialogue-fea5e88344ed92220bcb210bd8cac15f.tres"
+
+[deps]
+
+source_file="res://dad.dialogue"
+dest_files=["res://.godot/imported/dad.dialogue-fea5e88344ed92220bcb210bd8cac15f.tres"]
+
+[params]
+
+defaults=true

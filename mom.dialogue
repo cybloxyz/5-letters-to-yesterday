@@ -1,0 +1,12 @@
+~ start
+Pommeline: mom?
+Pommeline: dad?
+Pommeline: am i dreaming?
+- call them
+	Mom: come here! are you done collecting the apples honey?
+	Dad: we should preparing our picnic, another apple pie picnic!
+- stay
+	Mom: come here! are you done collecting the apples honey?
+	Dad: someone looks sad today, what happened sweetheart?
+	talk to them
+=> END

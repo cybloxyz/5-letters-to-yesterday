@@ -19,6 +19,9 @@
 [ext_resource type="Texture2D" uid="uid://wfmfarkkbvb6" path="res://assets/foliage_pack/bush_8.png" id="15_21fhi"]
 [ext_resource type="Texture2D" uid="uid://84yu362swq4e" path="res://assets/foliage_pack/bush_7.png" id="16_js7m7"]
 [ext_resource type="Script" uid="uid://ccceq6cc64atu" path="res://scenes/dilog.gd" id="17_6x48w"]
+[ext_resource type="Resource" uid="uid://mcxocte4qg5o" path="res://mama.dialogue" id="17_21fhi"]
+[ext_resource type="Resource" uid="uid://drjwvlbyppndw" path="res://dad.dialogue" id="17_js7m7"]
+[ext_resource type="Resource" uid="uid://dmhm2rk38f5rl" path="res://mom.dialogue" id="18_j2bb5"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6x48w"]
 texture = ExtResource("2_wiw1g")
@@ -2241,7 +2244,7 @@ radius = 92.0
 height = 320.0
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_r88j4"]
-size = Vector2(470, 733)
+size = Vector2(55, 733)
 
 [node name="garden" type="Node2D" unique_id=1876068722]
 script = ExtResource("1_r88j4")
@@ -3079,6 +3082,7 @@ position = Vector2(4981, 542)
 
 [node name="Area2D" type="Area2D" parent="StaticBody2D" unique_id=644753230 groups=["NPC"]]
 script = ExtResource("7_v6x8h")
+file_dialog = ExtResource("17_js7m7")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D/Area2D" unique_id=178483457]
 shape = SubResource("CircleShape2D_qkxju")
@@ -3094,7 +3098,7 @@ position = Vector2(4593, 228)
 
 [node name="Area2D" type="Area2D" parent="StaticBody2D2" unique_id=151149051 groups=["NPC"]]
 script = ExtResource("7_v6x8h")
-target_scene = "uid://boemg7vb1cd6g"
+file_dialog = ExtResource("17_21fhi")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2/Area2D" unique_id=1451950681]
 shape = SubResource("CircleShape2D_qkxju")
@@ -3102,6 +3106,15 @@ shape = SubResource("CircleShape2D_qkxju")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=2005211491]
 position = Vector2(-4, 52)
 shape = SubResource("CapsuleShape2D_pui1t")
+
+[node name="Area2D2" type="Area2D" parent="." unique_id=1962791700 groups=["aim"]]
+position = Vector2(3852, 1747)
+script = ExtResource("17_6x48w")
+file_dialog = ExtResource("18_j2bb5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D2" unique_id=560796260]
+position = Vector2(493.5, -1185.5)
+shape = SubResource("RectangleShape2D_r88j4")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=334031546 groups=["aim"]]
 position = Vector2(1876, 1745)
@@ -3116,7 +3129,7 @@ shape = SubResource("RectangleShape2D_r88j4")
 position = Vector2(329, -114.999985)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1498000665]
-position = Vector2(171.42856, 398.5714)
+position = Vector2(575.71423, 407.14285)
 zoom = Vector2(1.35, 1.35)
 limit_left = 0
 limit_top = -220

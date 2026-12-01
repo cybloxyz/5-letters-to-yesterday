@@ -1,0 +1,12 @@
+~ start
+Mom: what's wrong mommy's little pomme?
+- i don't want to be left alone again
+	Mom: no one leaves you..is everything okay?
+	Pommeline: lie..i am the one who survived the car accident
+	Pommeline: it feels so lonely
+	- talk to dad
+	=> END
+- (quiet)
+	Mom: what bothering you..?
+	Mom: maybe you want to talk with dad?
+=> END

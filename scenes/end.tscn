@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://cytt56fk4crnd" path="res://assets/Tak berjudul62_20261122115730.png" id="11_liw33"]
 [ext_resource type="Texture2D" uid="uid://bdv5mhmkxyr23" path="res://assets/Tak berjudul62_20261122115108.png" id="12_wrlrt"]
 [ext_resource type="Script" uid="uid://7ccb2o3gkw25" path="res://scenes/talkpie.gd" id="13_gm2es"]
+[ext_resource type="Resource" uid="uid://b2h1jal56j0pu" path="res://dialogue/daend.dialogue" id="14_stj65"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lhr70"]
 texture = ExtResource("2_oc5t2")
@@ -2178,6 +2179,7 @@ fill_to = Vector2(0.5, 0)
 script = ExtResource("1_sf0ys")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=2105908103]
+visible = false
 color = Color(0.04534746, 0.045347676, 0.06621085, 1)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=834697273]
@@ -2212,25 +2214,28 @@ limit_right = 1149
 limit_bottom = 650
 position_smoothing_enabled = true
 
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1484535053]
+[node name="minime" type="StaticBody2D" parent="." unique_id=1484535053]
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="StaticBody2D" unique_id=38152468]
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="minime" unique_id=38152468]
 position = Vector2(1075.0001, 562.00006)
 scale = Vector2(0.2, 0.2)
 sprite_frames = SubResource("SpriteFrames_pui1t")
+frame = 3
+frame_progress = 1.0
 
-[node name="Area2D" type="Area2D" parent="StaticBody2D" unique_id=1319350472 groups=["NPC"]]
+[node name="Area2D" type="Area2D" parent="minime" unique_id=1319350472 groups=["NPC"]]
 script = ExtResource("13_gm2es")
+file_dialog = ExtResource("14_stj65")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D/Area2D" unique_id=1716789036]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="minime/Area2D" unique_id=1716789036]
 position = Vector2(1010.25, 570.75)
 shape = SubResource("RectangleShape2D_gt5g8")
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1150741580]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="minime" unique_id=1150741580]
 position = Vector2(1074, 571)
 shape = SubResource("CapsuleShape2D_08bal")
 
-[node name="PointLight2D" type="PointLight2D" parent="StaticBody2D" unique_id=1495680884]
+[node name="PointLight2D" type="PointLight2D" parent="minime" unique_id=1495680884]
 position = Vector2(1068, 555)
 scale = Vector2(2.9017882, 3.4139616)
 color = Color(0.4140607, 0.23767063, 0.13655266, 1)

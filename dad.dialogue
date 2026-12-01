@@ -1,0 +1,16 @@
+~ start
+Dad: you're good?
+- no one loves me
+	Pommeline: dad, bring me with you..
+	Dad: live a life, make the apple pie again
+	Dad: we’re already over 30, you still have plenty of time honey..
+	- but dad..
+		Dad: read our journal and you'll know you are loved
+		do SceneTransition.change_scene("res://scenes/scene_1.tscn")
+- (quiet)
+	Dad: live a life, make the apple pie again
+	Dad: we’re already over 30, you still have plenty of time honey..
+	- but dad..
+		Dad: read our journal and you'll know you are loved
+		do SceneTransition.change_scene("res://scenes/scene_1.tscn")
+=> END
