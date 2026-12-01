@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://d12b7dltc6vb6"]
 
-[ext_resource type="Script" uid="uid://ce7ecfu63vy4l" path="res://intro.gd" id="1_sb8jg"]
+[ext_resource type="Script" uid="uid://ce7ecfu63vy4l" path="res://scenes/intro.gd" id="1_sb8jg"]
 [ext_resource type="LabelSettings" uid="uid://cs0u2x4bjks4h" path="res://augie.tres" id="2_vltdc"]
 
 [sub_resource type="Animation" id="Animation_33sem"]

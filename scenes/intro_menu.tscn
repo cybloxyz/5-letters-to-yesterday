@@ -1,65 +1,85 @@
 [gd_scene format=3 uid="uid://bnpgbbgg4dt56"]
 
-[ext_resource type="Texture2D" uid="uid://c0ewnhr8j446t" path="res://assets/Cuplikan layar dari 2026-11-22 12-42-30.png" id="1_8nejy"]
-[ext_resource type="FontFile" uid="uid://bt5bvgx6kavjq" path="res://assets/fonts/augiepixel.ttf" id="2_gx0xj"]
-[ext_resource type="Texture2D" uid="uid://j3dtj6ikwd06" path="res://assets/DEMO_Cozy_UI_Pack_doboui/Buttons/Round/RoundButton2_white.png" id="3_vns2p"]
-[ext_resource type="Script" uid="uid://cc8wxgsfe1mwk" path="res://button.gd" id="4_i7mtl"]
+[ext_resource type="Texture2D" uid="uid://cm5i4dk8s4rcm" path="res://assets/other assets/Tak berjudul79_20261130153104.png" id="1_8nejy"]
+[ext_resource type="Script" uid="uid://bufdeao22w3pc" path="res://scenes/intro_menu.gd" id="1_i7mtl"]
+[ext_resource type="Texture2D" uid="uid://dpxuqwj1g2dnv" path="res://assets/other assets/Cuplikan_layar_dari_2026-11-30_16-28-01-removebg-preview.png" id="2_gx0xj"]
+[ext_resource type="Texture2D" uid="uid://dqmc2s0mxrjpp" path="res://assets/other assets/Cuplikan_layar_dari_2026-11-30_16-28-35-removebg-preview.png" id="3_vns2p"]
+[ext_resource type="Script" uid="uid://cc8wxgsfe1mwk" path="res://scenes/button.gd" id="4_i7mtl"]
+[ext_resource type="FontFile" uid="uid://bt5bvgx6kavjq" path="res://assets/fonts/augiepixel.ttf" id="5_gx0xj"]
+[ext_resource type="Script" uid="uid://dc3crjqer2cjq" path="res://button.gd" id="5_i7mtl"]
+[ext_resource type="AudioStream" uid="uid://cekgrlkub1085" path="res://assets/Sound Effects/cozy_fx_3.ogg" id="6_22o1t"]
 
-[sub_resource type="LabelSettings" id="LabelSettings_pui1t"]
-font = ExtResource("2_gx0xj")
-font_size = 120
+[sub_resource type="Gradient" id="Gradient_22o1t"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_22o1t"]
+gradient = SubResource("Gradient_22o1t")
+width = 100
+height = 90
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
 
 [node name="MainMenu" type="Node2D" unique_id=43457373]
+script = ExtResource("1_i7mtl")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1426186]
-position = Vector2(559.50006, 403)
-scale = Vector2(2.1219513, 2.7770271)
+[node name="TakBerjudul7920261130153104" type="Sprite2D" parent="." unique_id=15432091]
+position = Vector2(614, 325)
 texture = ExtResource("1_8nejy")
 
-[node name="Label" type="Label" parent="." unique_id=1965583750]
-offset_left = 339.0
-offset_top = 129.0
-offset_right = 775.0
-offset_bottom = 245.0
-text = "5 LETTERS"
-label_settings = SubResource("LabelSettings_pui1t")
-
-[node name="Label3" type="Label" parent="." unique_id=501899096]
-offset_left = 300.0
-offset_top = 248.0
-offset_right = 818.0
-offset_bottom = 364.0
-text = "yesterday"
-label_settings = SubResource("LabelSettings_pui1t")
-
-[node name="Label2" type="Label" parent="." unique_id=628750523]
-offset_left = 670.0
-offset_top = 214.0
-offset_right = 728.0
-offset_bottom = 276.0
-theme_override_fonts/font = ExtResource("2_gx0xj")
-theme_override_font_sizes/font_size = 64
-text = "to"
-
-[node name="TextureButton" type="TextureButton" parent="." unique_id=1077699051]
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1503477176]
 custom_minimum_size = Vector2(80, 80)
-custom_maximum_size = Vector2(250, -1)
-offset_left = 431.0
-offset_top = 353.0
-offset_right = 681.0
-offset_bottom = 514.0
-texture_normal = ExtResource("3_vns2p")
+offset_left = 665.0
+offset_top = 285.0
+offset_right = 944.0
+offset_bottom = 416.0
+toggle_mode = true
+texture_normal = ExtResource("2_gx0xj")
+texture_pressed = ExtResource("3_vns2p")
+texture_hover = ExtResource("3_vns2p")
+stretch_mode = 5
+script = ExtResource("5_i7mtl")
+target_scene = "uid://d12b7dltc6vb6"
+click_sound = ExtResource("6_22o1t")
+
+[node name="Label" type="Label" parent="TextureButton" unique_id=1853245922]
+layout_mode = 0
+offset_left = 75.0
+offset_top = 37.0
+offset_right = 208.0
+offset_bottom = 95.0
+theme_override_fonts/font = ExtResource("5_gx0xj")
+theme_override_font_sizes/font_size = 60
+text = "START"
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=1238807956]
+custom_minimum_size = Vector2(80, 80)
+offset_left = 658.0
+offset_top = 418.0
+offset_right = 950.0
+offset_bottom = 549.0
+toggle_mode = true
+texture_normal = ExtResource("2_gx0xj")
+texture_pressed = ExtResource("3_vns2p")
+texture_hover = ExtResource("3_vns2p")
 stretch_mode = 5
 script = ExtResource("4_i7mtl")
-target_scene = "uid://d12b7dltc6vb6"
 
-[node name="Label" type="Label" parent="TextureButton" unique_id=548527067]
+[node name="Label" type="Label" parent="TextureButton2" unique_id=723710536]
 layout_mode = 0
-offset_left = 70.0
-offset_top = 51.0
-offset_right = 185.0
-offset_bottom = 102.0
-theme_override_colors/font_color = Color(0.12941177, 0.79607844, 0.8784314, 0.81960785)
-theme_override_fonts/font = ExtResource("2_gx0xj")
-theme_override_font_sizes/font_size = 52
-text = "START"
+offset_left = 55.0
+offset_top = 35.0
+offset_right = 236.0
+offset_bottom = 93.0
+theme_override_fonts/font = ExtResource("5_gx0xj")
+theme_override_font_sizes/font_size = 60
+text = "Journal"
+
+[node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1916005311]
+color = Color(0.3305625, 0.24575222, 0.19780314, 1)
+
+[node name="PointLight2D" type="PointLight2D" parent="." unique_id=825579947]
+position = Vector2(522, 351.00003)
+scale = Vector2(2.9017882, 3.4139616)
+energy = 1.1
+texture = SubResource("GradientTexture2D_22o1t")

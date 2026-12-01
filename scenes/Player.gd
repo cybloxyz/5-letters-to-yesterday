@@ -12,6 +12,9 @@ const SPEED = 400.0
 
 # Referensi Label teks petunjuk interaksi
 @onready var label_interaksi = $LabelInteraksi
+# Tambahkan baris ini di bawah @onready var label_interaksi = $LabelInteraksi
+@onready var lampu_player = $LampuPlayer
+
 
 # Menyimpan arah terakhir ("left", "right", "front", "back")
 var arah_terakhir = "front"
@@ -28,10 +31,11 @@ func _ready() -> void:
 	label_interaksi.visible = false
 
 func _physics_process(delta: float) -> void:
-	# Hentikan gerakan saat sedang membaca dialog / melakukan aksi
+	# Hentikan gerakan dan ubah ke animasi idle saat sedang membaca dialog / melakukan aksi
 	if sedang_aksi:
 		velocity = Vector2.ZERO
 		move_and_slide()
+		update_animasi(Vector2.ZERO)
 		return
 
 	# Ambil input 4 arah (Panah Atas, Bawah, Kiri, Kanan)
@@ -82,6 +86,7 @@ func lakukan_interaksi() -> void:
 		elif objek_di_dekat.is_in_group("paper"):
 			label_interaksi.visible = false
 			sedang_aksi = true
+			update_animasi(Vector2.ZERO)
 			
 			if objek_di_dekat.has_method("ambil"):
 				objek_di_dekat.ambil()
@@ -99,6 +104,7 @@ func lakukan_interaksi() -> void:
 			
 			if objek_di_dekat.get("file_dialog") != null:
 				sedang_aksi = true # Kunci gerakan player
+				update_animasi(Vector2.ZERO)
 				DialogueManager.dialogue_ended.connect(_on_npc_dialogue_ended, CONNECT_ONE_SHOT)
 				DialogueManager.show_dialogue_balloon(objek_di_dekat.file_dialog, objek_di_dekat.judul_dialog)
 				return
@@ -115,6 +121,7 @@ func lakukan_interaksi() -> void:
 			# Jika NPC punya file dialog -> jalankan dialog
 			if objek_di_dekat.get("file_dialog") != null:
 				sedang_aksi = true # Kunci gerakan player
+				update_animasi(Vector2.ZERO)
 				DialogueManager.dialogue_ended.connect(_on_npc_dialogue_ended, CONNECT_ONE_SHOT)
 				DialogueManager.show_dialogue_balloon(objek_di_dekat.file_dialog, objek_di_dekat.judul_dialog)
 				return
@@ -133,9 +140,6 @@ func _on_npc_dialogue_ended(_resource: DialogueResource) -> void:
 	sedang_aksi = false
 
 func update_animasi(input_vector: Vector2) -> void:
-	if sedang_aksi:
-		return
-
 	# 1. Sembunyikan semua sprite terlebih dahulu
 	sprite_jump.visible = false
 	sprite_walk.visible = false
@@ -165,7 +169,7 @@ func update_animasi(input_vector: Vector2) -> void:
 			sprite_vert.visible = true
 			sprite_vert.play("front")
 
-	# 4. Jika diam -> pisahkan antara sprite 3 (kiri/kanan) dan sprite 4 (depan/belakang)
+	# 4. Jika diam (termasuk saat dialog muncul) -> pisahkan antara sprite 3 (kiri/kanan) dan sprite 4 (depan/belakang)
 	else:
 		if arah_terakhir == "left" or arah_terakhir == "right":
 			sprite_idle.visible = true
@@ -191,6 +195,10 @@ func _on_ambil_area_entered(area: Area2D) -> void:
 		objek_di_dekat = area
 		label_interaksi.text = "[E] to Read"
 		label_interaksi.visible = true
+	elif area.is_in_group("pintu2"):
+		objek_di_dekat = area
+		label_interaksi.text = "[E] to Enter"
+		label_interaksi.visible = true
 	elif area.is_in_group("item"):
 		objek_di_dekat = area
 		label_interaksi.text = "[E] to Interact"
@@ -204,3 +212,32 @@ func _on_ambil_area_exited(area: Area2D) -> void:
 	if area == objek_di_dekat:
 		objek_di_dekat = null
 		label_interaksi.visible = false
+
+# --- KONTROL LAMPU AREA GELAP ---
+func nyalakan_lampu(kekuatan: float = 1.2) -> void:
+	var tween = create_tween()
+	tween.tween_property(lampu_player, "energy", kekuatan, 0.3)
+
+func matikan_lampu() -> void:
+	var tween = create_tween()
+	tween.tween_property(lampu_player, "energy", 0.0, 0.3)
+
+
+func _on_area_2d_area_entered(area: Area2D) -> void:
+	if area.is_in_group("aim"):
+		# Pastikan tidak memicu dialog ganda jika sedang beraksi
+		if sedang_aksi:
+			return
+			
+		# Kunci gerakan player selama dialog berjalan dan ubah ke idle
+		sedang_aksi = true
+		update_animasi(Vector2.ZERO)
+		
+		# Hubungkan sinyal selesai dialog untuk membuka kunci gerakan kembali
+		DialogueManager.dialogue_ended.connect(_on_npc_dialogue_ended, CONNECT_ONE_SHOT)
+		
+		# Ambil file_dialog dan judul_dialog langsung dari node area "aim" tersebut
+		if area.get("file_dialog") != null:
+			DialogueManager.show_dialogue_balloon(area.file_dialog, area.judul_dialog)
+		else:
+			sedang_aksi = false

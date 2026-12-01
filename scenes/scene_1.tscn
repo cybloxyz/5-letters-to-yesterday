@@ -1,15 +1,15 @@
 [gd_scene format=4 uid="uid://boemg7vb1cd6g"]
 
 [ext_resource type="Texture2D" uid="uid://cwavbwlifk3jm" path="res://assets/tiles/Tileset_48x48_9.png" id="1_g2j0d"]
-[ext_resource type="Script" uid="uid://inryc30b4yd7" path="res://scenes/main.gd" id="1_ybqas"]
+[ext_resource type="Script" uid="uid://bd6megvfg5swa" path="res://scenes/scene_1.gd" id="1_rbtea"]
 [ext_resource type="PackedScene" uid="uid://dfl13ldhve2dh" path="res://scenes/Player.tscn" id="2_ka884"]
 [ext_resource type="Texture2D" uid="uid://bo5c84ui2v86c" path="res://assets/tiles/Grass.png" id="2_p837x"]
-[ext_resource type="Resource" uid="uid://b7npiipn7y78i" path="res://dialogue/paper2.dialogue" id="2_rbtea"]
 [ext_resource type="Texture2D" uid="uid://cnfoce0auvcx2" path="res://assets/tiles/Tileset_48x48_16.png" id="3_r02jg"]
 [ext_resource type="Script" uid="uid://dtqkadkwpxeg7" path="res://scenes/pintu.gd" id="4_ig65t"]
 [ext_resource type="Texture2D" uid="uid://cwrby4yduk74n" path="res://assets/tiles/Cuplikan layar dari 2026-11-22 15-41-34.png" id="5_lv108"]
 [ext_resource type="Texture2D" uid="uid://u2i0k35w68gp" path="res://assets/Tak berjudul66_20261122171721.png" id="6_ybqas"]
 [ext_resource type="Texture2D" uid="uid://itwv6dbevwih" path="res://assets/Tak berjudul66_20261122171505.png" id="7_rbtea"]
+[ext_resource type="Script" uid="uid://d4gi4i116fyx7" path="res://scenes/item.gd" id="8_jdgsh"]
 [ext_resource type="Texture2D" uid="uid://bmqft0gj5ag1h" path="res://assets/Tak berjudul66_20261122202506.png" id="8_p837x"]
 [ext_resource type="Texture2D" uid="uid://b6muwl81bh2cw" path="res://1.tres" id="9_r02jg"]
 [ext_resource type="Texture2D" uid="uid://b0dgo15tobtba" path="res://assets/Tak berjudul67_20261123173102.png" id="10_lv108"]
@@ -2143,7 +2143,7 @@ size = Vector2(138, 101.5)
 radius = 91.08787
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_htyq6"]
-size = Vector2(71.5, 134.5)
+size = Vector2(82.25, 134.5)
 
 [sub_resource type="CircleShape2D" id="CircleShape2D_rbtea"]
 radius = 33.06055
@@ -2152,8 +2152,7 @@ radius = 33.06055
 radius = 33.955853
 
 [node name="scene1" type="Node2D" unique_id=304914694]
-script = ExtResource("1_ybqas")
-dialog_kertas = ExtResource("2_rbtea")
+script = ExtResource("1_rbtea")
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1042385163]
 position = Vector2(-2, 0)
@@ -2163,7 +2162,7 @@ tile_set = SubResource("TileSet_xf8mg")
 [node name="Pintu" type="Area2D" parent="." unique_id=941110088 groups=["pintu"]]
 position = Vector2(-431, 1)
 script = ExtResource("4_ig65t")
-scene_tujuan = "uid://boemg7vb1cd6g"
+scene_tujuan = "uid://bkckpkln35epu"
 
 [node name="Sprite2D" type="Sprite2D" parent="Pintu" unique_id=1621748158]
 position = Vector2(555, -114)
@@ -2175,7 +2174,7 @@ visible = false
 position = Vector2(554.5, -155.5)
 shape = SubResource("RectangleShape2D_4p38b")
 
-[node name="laci" type="StaticBody2D" parent="." unique_id=1770029302 groups=["pintu"]]
+[node name="laci" type="StaticBody2D" parent="." unique_id=1770029302]
 position = Vector2(-585, -8)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="laci" unique_id=549661752]
@@ -2187,8 +2186,9 @@ position = Vector2(871, -19.999998)
 scale = Vector2(0.28, 0.28)
 texture = ExtResource("6_ybqas")
 
-[node name="Area2D" type="Area2D" parent="laci" unique_id=1058939253 groups=["pintu"]]
+[node name="Area2D" type="Area2D" parent="laci" unique_id=1058939253 groups=["item"]]
 collision_mask = 3
+script = ExtResource("8_jdgsh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="laci/Area2D" unique_id=723822416]
 position = Vector2(877, 14.5)
@@ -2205,6 +2205,7 @@ texture = ExtResource("7_rbtea")
 [node name="Area2D2" type="Area2D" parent="kasur" unique_id=625891830 groups=["item"]]
 collision_layer = 3
 collision_mask = 3
+script = ExtResource("8_jdgsh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="kasur/Area2D2" unique_id=525181570]
 position = Vector2(1029.5, 57)
@@ -2214,7 +2215,7 @@ shape = SubResource("RectangleShape2D_63yp2")
 position = Vector2(1028, 50)
 shape = SubResource("RectangleShape2D_o0vku")
 
-[node name="meja" type="StaticBody2D" parent="." unique_id=550915241 groups=["item"]]
+[node name="meja" type="StaticBody2D" parent="." unique_id=550915241]
 
 [node name="Sprite2D" type="Sprite2D" parent="meja" unique_id=1585113085]
 position = Vector2(1242, -31)
@@ -2226,6 +2227,7 @@ position = Vector2(1019, 13.25)
 shape = SubResource("RectangleShape2D_pui1t")
 
 [node name="Area2D" type="Area2D" parent="meja" unique_id=276611120 groups=["item"]]
+script = ExtResource("8_jdgsh")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="meja/Area2D" unique_id=412812239]
 position = Vector2(1018, 15)
@@ -2240,6 +2242,7 @@ region_rect = Rect2(510.79834, 437.63837, 379.3462, 378.6623)
 
 [node name="foto" type="Area2D" parent="." unique_id=258499925 groups=["item"]]
 position = Vector2(-112, -497)
+script = ExtResource("8_jdgsh")
 
 [node name="Sprite2D" type="Sprite2D" parent="foto" unique_id=1321586496]
 position = Vector2(738, 371.99997)
@@ -2249,11 +2252,12 @@ region_enabled = true
 region_rect = Rect2(559.13025, 137.69174, 292.67426, 291.9541)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="foto" unique_id=1077238246]
-position = Vector2(738.5, 413.5)
+position = Vector2(733.125, 413.5)
 shape = SubResource("RectangleShape2D_htyq6")
 
 [node name="mom" type="Area2D" parent="." unique_id=88724252 groups=["item"]]
 position = Vector2(64, -502)
+script = ExtResource("8_jdgsh")
 
 [node name="Sprite2D" type="Sprite2D" parent="mom" unique_id=1905675142]
 position = Vector2(701, 389)
@@ -2318,7 +2322,7 @@ shape = SubResource("CircleShape2D_jdgsh")
 position = Vector2(9.0000305, -284.99997)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1615219117]
-position = Vector2(-411.66663, -103.3333)
+position = Vector2(164.28564, 395.7143)
 scale = Vector2(0.99999994, 0.99999994)
 offset = Vector2(10, 0)
 zoom = Vector2(1.35, 1.35)

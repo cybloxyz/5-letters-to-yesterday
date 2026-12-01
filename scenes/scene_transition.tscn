@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b5m7kfnjdo2c7"]
 
-[ext_resource type="Script" uid="uid://cwxffah01dt1a" path="res://scenetransition.gd" id="1_jiq3i"]
+[ext_resource type="Script" uid="uid://cwxffah01dt1a" path="res://scenes/scenetransition.gd" id="1_jiq3i"]
 
 [sub_resource type="Animation" id="Animation_eo2u1"]
 length = 0.001
@@ -48,6 +48,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+mouse_filter = 2
 color = Color(0, 0, 0, 0)
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1209351338]

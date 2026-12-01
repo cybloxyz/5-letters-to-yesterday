@@ -4,8 +4,9 @@ extends CanvasLayer
 @onready var color_rect: ColorRect = $ColorRect
 
 func _ready() -> void:
-	# Pastikan layar transparan saat game pertama kali dibuka
+	# Pastikan layar transparan dan tidak memblokir klik mouse
 	color_rect.modulate.a = 0.0
+	color_rect.mouse_filter = Control.MOUSE_FILTER_IGNORE
 
 func change_scene(target_path: String) -> void:
 	# 1. Jalankan animasi layar menjadi gelap

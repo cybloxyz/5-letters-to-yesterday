@@ -18,6 +18,8 @@
 [ext_resource type="Texture2D" uid="uid://bq4w0l3sdra58" path="res://assets/foliage_pack/tree_1.png" id="12_2jhea"]
 [ext_resource type="Texture2D" uid="uid://blb7fmo0g1nd4" path="res://assets/foliage_pack/tree_2.png" id="13_iehv5"]
 [ext_resource type="Texture2D" uid="uid://c82687ev54h88" path="res://assets/20Free_icons/Apple_Icon.png" id="14_5fnaa"]
+[ext_resource type="Script" uid="uid://7ccb2o3gkw25" path="res://scenes/talkpie.gd" id="16_gkgdb"]
+[ext_resource type="Resource" uid="uid://ckkt10f4w55a2" path="res://dialogue/akhir.dialogue" id="17_w6jj4"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_sam04"]
 texture = ExtResource("2_ytg43")
@@ -2386,7 +2388,9 @@ scale = Vector2(0.3, 0.3)
 texture = ExtResource("9_7l5wv")
 flip_h = true
 
-[node name="Area2D" type="Area2D" parent="StaticBody2D" unique_id=1523396478]
+[node name="Area2D" type="Area2D" parent="StaticBody2D" unique_id=1523396478 groups=["NPC"]]
+script = ExtResource("16_gkgdb")
+file_dialog = ExtResource("17_w6jj4")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D/Area2D" unique_id=387057658]
 position = Vector2(-333, 574)

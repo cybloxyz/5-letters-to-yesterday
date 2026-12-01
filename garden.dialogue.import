@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://dvyom1tihb8ae"
+path="res://.godot/imported/garden.dialogue-0d4b8bd0f20d2ede42edbf7459529681.tres"
+
+[deps]
+
+source_file="res://garden.dialogue"
+dest_files=["res://.godot/imported/garden.dialogue-0d4b8bd0f20d2ede42edbf7459529681.tres"]
+
+[params]
+
+defaults=true

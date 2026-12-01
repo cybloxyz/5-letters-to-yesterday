@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://clfxr0v3bgfed"
+path="res://.godot/imported/endof.dialogue-9a63b5c0ef5fdf46df98dac28e02f1bd.tres"
+
+[deps]
+
+source_file="res://dialogue/endof.dialogue"
+dest_files=["res://.godot/imported/endof.dialogue-9a63b5c0ef5fdf46df98dac28e02f1bd.tres"]
+
+[params]
+
+defaults=true

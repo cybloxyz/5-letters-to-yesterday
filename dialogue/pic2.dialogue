@@ -1,3 +1,28 @@
 ~ start
-Pommeline: i need to get back!
+Pommeline: the door looks familiar, is this another side of my room? 
+Pommeline: it is locked but there are no scraps of paper what should i do..
+- break down the door
+	Pommeline: i won't break my own room door
+	- knock the door
+		Pommeline: i don't know wheter it is locked from inside or outside, no one answered
+		- search something
+			Pommeline: OH! I got a key from someone who opened my room door from the outside! That’s sure to be a big help!
+			- use the key
+				do SceneTransition.change_scene("res://scenes/end.tscn")
+	- search something
+		Pommeline: OH! I got a key from someone who opened my room door from the outside! That’s sure to be a big help!
+		- use the key
+			do SceneTransition.change_scene("res://scenes/end.tscn")
+- knock the door
+	Pommeline: i don't know wheter it is locked from inside or outside, no one answered
+	- break down the door
+		Pommeline: i won't break my own room door
+		- search something
+			Pommeline: OH! I got a key from someone who opened my room door from the outside! That’s sure to be a big help!
+			- use the key
+				do SceneTransition.change_scene("res://scenes/end.tscn")
+	- search something
+		Pommeline: OH! I got a key from someone who opened my room door from the outside! That’s sure to be a big help!
+		- use the key
+			do SceneTransition.change_scene("res://scenes/end.tscn")
 => END

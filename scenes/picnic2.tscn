@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://b7asia3yxdgsg"]
 
-[ext_resource type="Script" uid="uid://h3l20msfjvat" path="res://picnic_2.gd" id="1_yrlq8"]
+[ext_resource type="Script" uid="uid://h3l20msfjvat" path="res://scenes/picnic_2.gd" id="1_yrlq8"]
 [ext_resource type="Texture2D" uid="uid://c0ewnhr8j446t" path="res://assets/Cuplikan layar dari 2026-11-22 12-42-30.png" id="2_6sg5f"]
 [ext_resource type="Texture2D" uid="uid://cwavbwlifk3jm" path="res://assets/tiles/Tileset_48x48_9.png" id="3_8ityq"]
 [ext_resource type="Texture2D" uid="uid://bo5c84ui2v86c" path="res://assets/tiles/Grass.png" id="4_pne6h"]

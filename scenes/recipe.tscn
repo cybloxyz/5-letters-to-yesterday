@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://c44s3tkyckmf1"]
 
-[ext_resource type="Script" uid="uid://ccybwherqkytm" path="res://recipe.gd" id="1_36pb1"]
+[ext_resource type="Script" uid="uid://ccybwherqkytm" path="res://scenes/recipe.gd" id="1_36pb1"]
 [ext_resource type="Texture2D" uid="uid://c0ewnhr8j446t" path="res://assets/Cuplikan layar dari 2026-11-22 12-42-30.png" id="2_ix7lq"]
 [ext_resource type="Texture2D" uid="uid://d3x2pi6mgq3qj" path="res://assets/DEMO_Cozy_UI_Pack_doboui/Buttons/Round/RoundButton1_white.png" id="3_q0ils"]
 [ext_resource type="Texture2D" uid="uid://c82687ev54h88" path="res://assets/20Free_icons/Apple_Icon.png" id="4_5fq61"]

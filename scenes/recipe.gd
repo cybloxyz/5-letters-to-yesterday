@@ -1,6 +1,6 @@
 extends Node2D
 
-@export var next_scene_path: String = "res://grandmapie.tscn"
+@export var next_scene_path: String = "res://scenes/grandmapie.tscn"
 @export var durasi_try_again: float = 1.2
 
 # Semua key pakai bahasa Inggris huruf kecil

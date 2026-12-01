@@ -1,3 +1,9 @@
 ~ start
-Pommeline: AH! w..what happened!?
+Pommeline: i remember this, 5 years ago when grandma and i had an apple pie picnic, just a week before that car accident..
+Pommeline: i feel so alive..
+- get closer to grandma
+	Pommeline: AH!!
+	do SceneTransition.change_scene("res://scenes/grandma_2.tscn")
+- back to the kitchen
+	do SceneTransition.change_scene("res://scenes/grandma_2.tscn")
 => END

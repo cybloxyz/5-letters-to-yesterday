@@ -1,53 +1,26 @@
 [gd_scene format=3 uid="uid://b7ss7c4sytulw"]
 
-[ext_resource type="Script" uid="uid://bh0bk865hidac" path="res://scenes/hud.gd" id="1_7axt1"]
-[ext_resource type="Texture2D" uid="uid://mussvgm8qmaw" path="res://assets/DEMO_Cozy_UI_Pack_doboui/Inventory/ItemSlots/ItemSlotsDefault/ItemSlot1.png" id="2_owpp6"]
-[ext_resource type="Texture2D" uid="uid://b0dgo15tobtba" path="res://assets/Tak berjudul67_20261123173102.png" id="3_bvnf8"]
-[ext_resource type="Texture2D" uid="uid://ddqnu0hk14x7n" path="res://assets/Tak berjudul67_20261123173057.png" id="4_y5mtt"]
-[ext_resource type="LabelSettings" uid="uid://cs0u2x4bjks4h" path="res://augie.tres" id="5_g1y03"]
+[ext_resource type="Texture2D" uid="uid://c8rcdvuougdst" path="res://assets/Tak berjudul80_20261130170839.png" id="1_7axt1"]
+[ext_resource type="Script" uid="uid://bh0bk865hidac" path="res://scenes/hud.gd" id="1_g1y03"]
+[ext_resource type="Texture2D" uid="uid://dbwcks6p1w5xs" path="res://assets/DEMO_Cozy_UI_Pack_doboui/Cards/CardRegular/CardRegular1_red.png" id="2_y5mtt"]
 
 [node name="HUD" type="CanvasLayer" unique_id=14374022]
-script = ExtResource("1_7axt1")
+script = ExtResource("1_g1y03")
 
-[node name="LabelWaktu" type="Label" parent="." unique_id=488823207]
-offset_right = 40.0
-offset_bottom = 23.0
+[node name="TextureButton" type="TextureButton" parent="." unique_id=776388313]
+custom_maximum_size = Vector2(90, 90)
+offset_left = 1022.0
+offset_top = 80.0
+offset_right = 1112.0
+offset_bottom = 170.0
+texture_normal = ExtResource("1_7axt1")
+stretch_mode = 0
 
-[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=724200064]
-custom_minimum_size = Vector2(300, 0)
-custom_maximum_size = Vector2(400, -1)
-offset_right = 300.0
-offset_bottom = 80.0
-offset_transform_enabled = true
-offset_transform_position = Vector2(40, 40)
-
-[node name="TextureRect" type="TextureRect" parent="HBoxContainer" unique_id=806388415]
-custom_minimum_size = Vector2(80, 0)
-custom_maximum_size = Vector2(80, 80)
-layout_mode = 2
-offset_transform_position = Vector2(35, 35)
-texture = ExtResource("2_owpp6")
-
-[node name="Sprite2D" type="Sprite2D" parent="HBoxContainer" unique_id=1076768211]
-position = Vector2(133.99998, 35.999996)
-scale = Vector2(0.05, 0.05)
-texture = ExtResource("3_bvnf8")
-
-[node name="Sprite2D2" type="Sprite2D" parent="HBoxContainer" unique_id=52701163]
-position = Vector2(135.00002, 39)
-scale = Vector2(0.05, 0.05)
-texture = ExtResource("4_y5mtt")
-
-[node name="Label" type="Label" parent="HBoxContainer" unique_id=1047616505]
-custom_minimum_size = Vector2(120, 40)
-custom_maximum_size = Vector2(200, 100)
-layout_mode = 2
-text = "0"
-label_settings = ExtResource("5_g1y03")
-horizontal_alignment = 2
-
-[node name="TombolMenu" type="Button" parent="." unique_id=278617705]
-offset_right = 8.0
-offset_bottom = 8.0
-
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1257710034]
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=1039445992]
+custom_maximum_size = Vector2(65, 65)
+offset_left = 1040.0
+offset_top = 197.0
+offset_right = 1105.0
+offset_bottom = 262.0
+texture_normal = ExtResource("2_y5mtt")
+stretch_mode = 0

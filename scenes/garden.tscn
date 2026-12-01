@@ -1,12 +1,13 @@
 [gd_scene format=4 uid="uid://ddl7313cx4s4o"]
 
 [ext_resource type="Texture2D" uid="uid://c0ewnhr8j446t" path="res://assets/Cuplikan layar dari 2026-11-22 12-42-30.png" id="1_5pv02"]
+[ext_resource type="Script" uid="uid://bayo5k7r8lhea" path="res://scenes/garden.gd" id="1_r88j4"]
 [ext_resource type="Texture2D" uid="uid://cwavbwlifk3jm" path="res://assets/tiles/Tileset_48x48_9.png" id="2_wiw1g"]
 [ext_resource type="Texture2D" uid="uid://bo5c84ui2v86c" path="res://assets/tiles/Grass.png" id="3_8csfy"]
 [ext_resource type="Texture2D" uid="uid://cnfoce0auvcx2" path="res://assets/tiles/Tileset_48x48_16.png" id="4_dfwg7"]
 [ext_resource type="Texture2D" uid="uid://cn46kgeod0t3d" path="res://assets/tiles/Water.png" id="5_la7hl"]
 [ext_resource type="Texture2D" uid="uid://cri4w6y72sbxw" path="res://assets/tiles/Fences.png" id="6_3txl1"]
-[ext_resource type="Script" uid="uid://bxv3hb7viwn24" path="res://apple.gd" id="7_v6x8h"]
+[ext_resource type="Script" uid="uid://bxv3hb7viwn24" path="res://scenes/apple.gd" id="7_v6x8h"]
 [ext_resource type="Texture2D" uid="uid://c82687ev54h88" path="res://assets/20Free_icons/Apple_Icon.png" id="8_f5kbm"]
 [ext_resource type="PackedScene" uid="uid://dfl13ldhve2dh" path="res://scenes/Player.tscn" id="9_1diec"]
 [ext_resource type="Resource" uid="uid://d3a4axettkg5g" path="res://dialogue/apple.dialogue" id="9_6x48w"]
@@ -17,6 +18,7 @@
 [ext_resource type="Texture2D" uid="uid://4qoexxt0mhgq" path="res://assets/foliage_pack/tree_6.png" id="14_j2bb5"]
 [ext_resource type="Texture2D" uid="uid://wfmfarkkbvb6" path="res://assets/foliage_pack/bush_8.png" id="15_21fhi"]
 [ext_resource type="Texture2D" uid="uid://84yu362swq4e" path="res://assets/foliage_pack/bush_7.png" id="16_js7m7"]
+[ext_resource type="Script" uid="uid://ccceq6cc64atu" path="res://scenes/dilog.gd" id="17_6x48w"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6x48w"]
 texture = ExtResource("2_wiw1g")
@@ -2231,7 +2233,18 @@ sources/0 = SubResource("TileSetAtlasSource_d0o5p")
 [sub_resource type="CircleShape2D" id="CircleShape2D_pui1t"]
 radius = 22.0
 
+[sub_resource type="CircleShape2D" id="CircleShape2D_qkxju"]
+radius = 143.12582
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pui1t"]
+radius = 92.0
+height = 320.0
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_r88j4"]
+size = Vector2(470, 733)
+
 [node name="garden" type="Node2D" unique_id=1876068722]
+script = ExtResource("1_r88j4")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=710324160]
 position = Vector2(2556.0002, 334)
@@ -2357,7 +2370,6 @@ shape = SubResource("CircleShape2D_pui1t")
 [node name="apple9" type="Area2D" parent="." unique_id=1835967925 groups=["item"]]
 position = Vector2(970, 212)
 script = ExtResource("7_v6x8h")
-file_dialog = ExtResource("9_6x48w")
 
 [node name="Sprite2D" type="Sprite2D" parent="apple9" unique_id=1364311020]
 position = Vector2(584.99994, 235.99998)
@@ -2534,19 +2546,6 @@ scale = Vector2(0.1, 0.1)
 texture = ExtResource("8_f5kbm")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="apple22" unique_id=1700082952]
-position = Vector2(585, 235)
-shape = SubResource("CircleShape2D_pui1t")
-
-[node name="apple23" type="Area2D" parent="." unique_id=393504421 groups=["item"]]
-position = Vector2(4315, 291)
-script = ExtResource("7_v6x8h")
-
-[node name="Sprite2D" type="Sprite2D" parent="apple23" unique_id=958367299]
-position = Vector2(584.99994, 235.99998)
-scale = Vector2(0.1, 0.1)
-texture = ExtResource("8_f5kbm")
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="apple23" unique_id=1101215177]
 position = Vector2(585, 235)
 shape = SubResource("CircleShape2D_pui1t")
 
@@ -3073,10 +3072,50 @@ position = Vector2(3376, -884)
 scale = Vector2(0.7, 0.7)
 texture = ExtResource("16_js7m7")
 
-[node name="CharacterBody2D" parent="." unique_id=713031607 instance=ExtResource("9_1diec")]
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1729336837]
+position = Vector2(4981, 542)
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1229987668]
+
+[node name="Area2D" type="Area2D" parent="StaticBody2D" unique_id=644753230 groups=["NPC"]]
+script = ExtResource("7_v6x8h")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D/Area2D" unique_id=178483457]
+shape = SubResource("CircleShape2D_qkxju")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1411848107]
+position = Vector2(-4, 52)
+shape = SubResource("CapsuleShape2D_pui1t")
+
+[node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=994457211]
+position = Vector2(4593, 228)
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D2" unique_id=525749224]
+
+[node name="Area2D" type="Area2D" parent="StaticBody2D2" unique_id=151149051 groups=["NPC"]]
+script = ExtResource("7_v6x8h")
+target_scene = "uid://boemg7vb1cd6g"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2/Area2D" unique_id=1451950681]
+shape = SubResource("CircleShape2D_qkxju")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=2005211491]
+position = Vector2(-4, 52)
+shape = SubResource("CapsuleShape2D_pui1t")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=334031546 groups=["aim"]]
+position = Vector2(1876, 1745)
+script = ExtResource("17_6x48w")
+file_dialog = ExtResource("9_6x48w")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=922686020]
+position = Vector2(219, -1185.5)
+shape = SubResource("RectangleShape2D_r88j4")
+
+[node name="Player" parent="." unique_id=713031607 instance=ExtResource("9_1diec")]
 position = Vector2(329, -114.999985)
 
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=1498000665]
+[node name="Camera2D" type="Camera2D" parent="Player" unique_id=1498000665]
 position = Vector2(171.42856, 398.5714)
 zoom = Vector2(1.35, 1.35)
 limit_left = 0

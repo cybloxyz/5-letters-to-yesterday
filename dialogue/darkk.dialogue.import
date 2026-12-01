@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bmb6wlai447s3"
+path="res://.godot/imported/darkk.dialogue-666e85c94456ba834e6db81bf294f6b8.tres"
+
+[deps]
+
+source_file="res://dialogue/darkk.dialogue"
+dest_files=["res://.godot/imported/darkk.dialogue-666e85c94456ba834e6db81bf294f6b8.tres"]
+
+[params]
+
+defaults=true

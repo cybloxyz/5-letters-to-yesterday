@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://ce5urtd1nefqq"]
 
-[ext_resource type="Script" uid="uid://cusbtg1f478dd" path="res://grandma_2.gd" id="1_u30de"]
+[ext_resource type="Script" uid="uid://cusbtg1f478dd" path="res://scenes/grandma_2.gd" id="1_u30de"]
 [ext_resource type="Texture2D" uid="uid://cwavbwlifk3jm" path="res://assets/tiles/Tileset_48x48_9.png" id="2_fl5of"]
 [ext_resource type="Texture2D" uid="uid://bo5c84ui2v86c" path="res://assets/tiles/Grass.png" id="3_r1phw"]
 [ext_resource type="Texture2D" uid="uid://cnfoce0auvcx2" path="res://assets/tiles/Tileset_48x48_16.png" id="4_5felw"]
@@ -2133,22 +2133,11 @@ load_path = "res://.godot/imported/lb.png-9bcb54fe593c47296be73db765d64d0f.ctex"
 [sub_resource type="CircleShape2D" id="CircleShape2D_yy63u"]
 radius = 33.06055
 
-[sub_resource type="Gradient" id="Gradient_5q3lk"]
-colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_pnm37"]
-gradient = SubResource("Gradient_5q3lk")
-width = 100
-height = 110
-fill = 1
-fill_from = Vector2(0.5, 0.5)
-fill_to = Vector2(0.5, 0)
-
 [node name="grandma2" type="Node2D" unique_id=1174833309]
 script = ExtResource("1_u30de")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=1815714359]
-color = Color(0.35906908, 0.35906908, 0.35906908, 1)
+color = Color(0.20871013, 0.20871016, 0.20871013, 1)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1730544962]
 position = Vector2(-2, 0)
@@ -2162,7 +2151,7 @@ texture = ExtResource("5_xip47")
 region_enabled = true
 region_rect = Rect2(444.4361, 873.02625, 176.06604, 165.70923)
 
-[node name="Area2D" type="Area2D" parent="." unique_id=2041558317]
+[node name="Area2D" type="StaticBody2D" parent="." unique_id=1180577693]
 
 [node name="Sprite2D2" type="Sprite2D" parent="Area2D" unique_id=1154538159]
 position = Vector2(484, 197)
@@ -2248,7 +2237,7 @@ region_enabled = true
 region_rect = Rect2(313.41614, 452.0235, 231.64746, 311.39502)
 
 [node name="paper" type="Area2D" parent="." unique_id=1435617110 groups=["paper"]]
-position = Vector2(-183, -160)
+position = Vector2(-220, -135)
 script = ExtResource("10_4lrpx")
 
 [node name="Sprite2D" type="Sprite2D" parent="paper" unique_id=1599559237]
@@ -2262,7 +2251,7 @@ position = Vector2(641, 416)
 shape = SubResource("CircleShape2D_yy63u")
 
 [node name="paper3" type="Area2D" parent="." unique_id=1320459186 groups=["paper"]]
-position = Vector2(-401, -395)
+position = Vector2(-393, -303)
 script = ExtResource("10_4lrpx")
 
 [node name="Sprite2D" type="Sprite2D" parent="paper3" unique_id=1845451545]
@@ -2285,10 +2274,3 @@ limit_left = 0
 limit_top = -285
 limit_right = 875
 limit_bottom = 650
-
-[node name="PointLight2D" type="PointLight2D" parent="Player" unique_id=227654461]
-position = Vector2(179.99998, 391.42856)
-scale = Vector2(2.9017882, 3.4139616)
-energy = 1.1
-texture = SubResource("GradientTexture2D_pnm37")
-texture_scale = 1.2

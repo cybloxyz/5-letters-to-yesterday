@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://b2h1jal56j0pu"
+path="res://.godot/imported/daend.dialogue-609e5cbbfbb35f6b80244289b541047b.tres"
+
+[deps]
+
+source_file="res://dialogue/daend.dialogue"
+dest_files=["res://.godot/imported/daend.dialogue-609e5cbbfbb35f6b80244289b541047b.tres"]
+
+[params]
+
+defaults=true

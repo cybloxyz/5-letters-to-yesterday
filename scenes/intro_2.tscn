@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://b50f6vc2nxi6k"]
 
-[ext_resource type="Script" uid="uid://c1vxno0ac434h" path="res://intro_2.gd" id="1_sgi5e"]
+[ext_resource type="Script" uid="uid://c1vxno0ac434h" path="res://scenes/intro_2.gd" id="1_sgi5e"]
 [ext_resource type="Texture2D" uid="uid://bhxoqbtkrrd84" path="res://assets/Tak berjudul62_20261122085240.png" id="2_ruafn"]
 [ext_resource type="Texture2D" uid="uid://c3gdggja022ef" path="res://assets/Tak berjudul62_20261122085247.png" id="3_vcymj"]
 [ext_resource type="Texture2D" uid="uid://5hqmenhruvla" path="res://assets/Tak berjudul62_20261122085254.png" id="4_i8jvm"]

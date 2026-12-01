@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dfl13ldhve2dh"]
 
-[ext_resource type="Script" uid="uid://ctogso7u6xuj4" path="res://Player.gd" id="1_cw2d6"]
+[ext_resource type="Script" uid="uid://ctogso7u6xuj4" path="res://scenes/Player.gd" id="1_cw2d6"]
 [ext_resource type="Texture2D" uid="uid://dx2jp8qt74sl5" path="res://assets/Tak berjudul57_20261121155122.png" id="2_khinc"]
 [ext_resource type="Texture2D" uid="uid://bxhqvnt3ah8no" path="res://assets/Tak berjudul57_20261121155117.png" id="3_bruh7"]
 [ext_resource type="Texture2D" uid="uid://sxdqo36fpi82" path="res://assets/Tak berjudul58_20261121155630.png" id="4_6eyey"]
@@ -375,7 +375,18 @@ animations = [{
 font = ExtResource("12_o4126")
 font_size = 42
 
-[node name="Player" type="CharacterBody2D" unique_id=713031607]
+[sub_resource type="Gradient" id="Gradient_q8u5g"]
+colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_o4126"]
+gradient = SubResource("Gradient_q8u5g")
+width = 100
+height = 110
+fill = 1
+fill_from = Vector2(0.5, 0.5)
+fill_to = Vector2(0.5, 0)
+
+[node name="Player" type="CharacterBody2D" unique_id=713031607 groups=["player"]]
 position = Vector2(418, 62)
 scale = Vector2(0.7, 0.7)
 collision_layer = 3
@@ -434,6 +445,13 @@ offset_top = 209.99998
 offset_right = 101.66668
 offset_bottom = 245.99998
 label_settings = SubResource("LabelSettings_pui1t")
+
+[node name="LampuPlayer" type="PointLight2D" parent="." unique_id=746234976]
+position = Vector2(172.8572, 404.2857)
+scale = Vector2(2.9017882, 3.4139616)
+energy = 0.0
+texture = SubResource("GradientTexture2D_o4126")
+texture_scale = 1.55
 
 [connection signal="area_entered" from="ambil" to="." method="_on_ambil_area_entered"]
 [connection signal="area_exited" from="ambil" to="." method="_on_ambil_area_exited"]

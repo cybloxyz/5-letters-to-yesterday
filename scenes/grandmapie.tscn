@@ -1,15 +1,15 @@
 [gd_scene format=4 uid="uid://bk68m6gxokqci"]
 
-[ext_resource type="Script" uid="uid://nst74se4xap7" path="res://grandmapie.gd" id="1_bh4oo"]
+[ext_resource type="Script" uid="uid://nst74se4xap7" path="res://scenes/grandmapie.gd" id="1_bh4oo"]
 [ext_resource type="Texture2D" uid="uid://cwavbwlifk3jm" path="res://assets/tiles/Tileset_48x48_9.png" id="1_xlwiv"]
 [ext_resource type="Texture2D" uid="uid://bo5c84ui2v86c" path="res://assets/tiles/Grass.png" id="2_lm4u8"]
 [ext_resource type="Texture2D" uid="uid://cnfoce0auvcx2" path="res://assets/tiles/Tileset_48x48_16.png" id="3_bh4oo"]
 [ext_resource type="Texture2D" uid="uid://cdcux13t8i558" path="res://assets/Tak berjudul72_20261127134100.png" id="4_o7lhm"]
 [ext_resource type="PackedScene" uid="uid://dfl13ldhve2dh" path="res://scenes/Player.tscn" id="5_b7c7p"]
 [ext_resource type="Texture2D" uid="uid://b6muwl81bh2cw" path="res://1.tres" id="6_g1gwk"]
-[ext_resource type="Script" uid="uid://bc1ra5ilxj6vg" path="res://area_2d_2.gd" id="6_o7lhm"]
+[ext_resource type="Script" uid="uid://bc1ra5ilxj6vg" path="res://scenes/area_2d_2.gd" id="6_o7lhm"]
 [ext_resource type="Texture2D" uid="uid://0sl8g5jufdsp" path="res://assets/pie.png" id="7_lm4u8"]
-[ext_resource type="Script" uid="uid://cm2w8irov7qfy" path="res://area_2d_3.gd" id="7_o7lhm"]
+[ext_resource type="Script" uid="uid://cm2w8irov7qfy" path="res://scenes/area_2d_3.gd" id="7_o7lhm"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dxidy"]
 texture = ExtResource("1_xlwiv")

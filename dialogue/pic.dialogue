@@ -1,4 +1,9 @@
 ~ start
 Pommeline: oh gosh, it is terrifying..
-Pommeline: how do i get back..
+- take a look
+	walk around
+	- get back to the kitchen
+		do SceneTransition.change_scene("res://scenes/grandma_2.tscn")
+- get back to the kitchen
+	do SceneTransition.change_scene("res://scenes/grandma_2.tscn")
 => END

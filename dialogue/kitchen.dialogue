@@ -1,7 +1,7 @@
 ~ start
-Pommeline: [[ uhuk | uhh ]], where is it, where is the kitchen earlier?..
+Pommeline: [[ uhuk, where is it, where is the kitchen?..| gosh, what happened here | i thought i just made an apple pie here | why is it looks so terrible]]
 - take a look
-	Pommeline: a door? since when? i remember it once a fridge
+	Pommeline: a door? since when? i remember it is a fridge before
 - go outside
-	do SceneTransition.change_scene("res://picnic2.tscn")
+	do SceneTransition.change_scene("res://scenes/picnic2.tscn")
 => END
