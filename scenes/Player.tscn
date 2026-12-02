@@ -7,7 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://vdqh7nxwwlad" path="res://assets/jump.png" id="5_d3wef"]
 [ext_resource type="Texture2D" uid="uid://bflkjoidg2k64" path="res://assets/Tak_berjudul56_20261121152956-removebg-preview.png" id="6_o4126"]
 [ext_resource type="Texture2D" uid="uid://ddi5my75egghr" path="res://assets/Tak_berjudul56_20261121152810-removebg-preview.png" id="7_lkdrv"]
-[ext_resource type="Texture2D" uid="uid://ce8ira6gdyeud" path="res://assets/Sprite Berjalan Gadis Kecil Tampak Belakang.png" id="8_bruh7"]
+[ext_resource type="Texture2D" uid="uid://b3w1iewlgg3jn" path="res://assets/Tak berjudul59_20261202120435.png" id="8_lkdrv"]
 [ext_resource type="Texture2D" uid="uid://dc6h5x7728uf6" path="res://assets/Lembar Sprite Gadis Berjalan Lucu(1).png" id="9_6eyey"]
 [ext_resource type="Texture2D" uid="uid://bl3cxjyyjisib" path="res://assets/Tak berjudul60_20261121191523.png" id="10_6eyey"]
 [ext_resource type="Texture2D" uid="uid://b6l3bsukk8gvo" path="res://assets/Tak berjudul58_20261121212953.png" id="11_d3wef"]
@@ -236,16 +236,16 @@ radius = 95.71423
 height = 262.0
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_srp4u"]
-atlas = ExtResource("8_bruh7")
-region = Rect2(521, 3, 507, 510)
+atlas = ExtResource("8_lkdrv")
+region = Rect2(63, 512, 491, 512)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_jfpux"]
-atlas = ExtResource("8_bruh7")
-region = Rect2(1028, 513, 507, 510)
+atlas = ExtResource("8_lkdrv")
+region = Rect2(532, 0, 502, 512)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_61ith"]
-atlas = ExtResource("8_bruh7")
-region = Rect2(14, 513, 507, 510)
+atlas = ExtResource("8_lkdrv")
+region = Rect2(994, 0, 497, 511)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ebwui"]
 atlas = ExtResource("9_6eyey")
@@ -260,8 +260,8 @@ atlas = ExtResource("9_6eyey")
 region = Rect2(1026, 3, 253, 1021)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_tk6la"]
-atlas = ExtResource("8_bruh7")
-region = Rect2(69, 0, 489, 512)
+atlas = ExtResource("8_lkdrv")
+region = Rect2(59, 0, 497, 511)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_b8lor"]
 atlas = ExtResource("10_6eyey")
@@ -289,7 +289,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"back",
-"speed": 6.0
+"speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -426,10 +426,10 @@ position = Vector2(202.85715, 372.85715)
 shape = SubResource("CapsuleShape2D_pui1t")
 
 [node name="AnimatedSprite2D4" type="AnimatedSprite2D" parent="." unique_id=323146523]
-position = Vector2(168, 415)
+position = Vector2(191.4286, 410.00003)
 scale = Vector2(0.6030138, 0.65444416)
 sprite_frames = SubResource("SpriteFrames_cw2d6")
-animation = &"front"
+animation = &"idleback"
 
 [node name="AnimatedSprite2D5" type="AnimatedSprite2D" parent="." unique_id=619029127]
 visible = false

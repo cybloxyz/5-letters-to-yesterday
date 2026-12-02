@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dw1mvl8slqoby"
-path="res://.godot/imported/index.png-80964ad67552d78b1e33f58ad16188ff.ctex"
+uid="uid://b3w1iewlgg3jn"
+path="res://.godot/imported/Tak berjudul59_20261202120435.png-5e9ff161a2a6cc7de9d15fcb8762d9ec.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://web/index.png"
-dest_files=["res://.godot/imported/index.png-80964ad67552d78b1e33f58ad16188ff.ctex"]
+source_file="res://assets/Tak berjudul59_20261202120435.png"
+dest_files=["res://.godot/imported/Tak berjudul59_20261202120435.png-5e9ff161a2a6cc7de9d15fcb8762d9ec.ctex"]
 
 [params]
 
