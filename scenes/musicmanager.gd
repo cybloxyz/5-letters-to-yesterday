@@ -48,16 +48,16 @@ func putar_lagu(lagu_baru: AudioStream) -> void:
 	# Hentikan animasi fade sebelumnya jika perpindahan scene terjadi sangat cepat
 	if tween_musik and tween_musik.is_valid():
 		tween_musik.kill()
-		
-	tween_musik = create_tween()
 	
-	# Jika ada lagu yang sedang berputar, lakukan FADE OUT dulu
+	# Jika ada lagu yang sedang berputar, buat tween untuk FADE OUT dulu
 	if pemutar_musik.playing:
+		tween_musik = create_tween()
 		tween_musik.tween_property(pemutar_musik, "volume_db", VOLUME_SENYAP, DURASI_FADE)
 		tween_musik.tween_callback(_mulai_lagu_baru.bind(lagu_baru))
 	else:
 		# Jika belum ada musik sama sekali, langsung mulai dan FADE IN
 		_mulai_lagu_baru(lagu_baru)
+
 
 func _mulai_lagu_baru(lagu_baru: AudioStream) -> void:
 	pemutar_musik.stream = lagu_baru

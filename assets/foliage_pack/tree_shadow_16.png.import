@@ -15,9 +15,9 @@ dest_files=["res://.godot/imported/tree_shadow_16.png-45bb9b37113a6c31efd0fda70c
 
 [params]
 
-compress/mode=0
+compress/mode=1
 compress/high_quality=false
-compress/lossy_quality=0.7
+compress/lossy_quality=0.8
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
 compress/hdr_compression=1

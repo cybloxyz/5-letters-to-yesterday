@@ -3,15 +3,15 @@ Pommeline: what paper is this?
 => END
 
 ~ kertas_1
-Catatan 1: Isi kertas pertama...
+Mom's notes: We leave early tomorrow for her favorite..
 => END
 
 ~ kertas_2
-Catatan 2: Isi kertas kedua...
+Dad's notes: I'm going to take a hundred photos of Pomm..
 => END
 
 ~ kertas_3
-Catatan 3: Isi kertas ketiga...
+Mom's notes: I promise to be there for the small thin..
 => END
 
 ~ kertas_4
@@ -21,5 +21,5 @@ Pommeline: i will keep it
 => END
 
 ~ paper_terkumpul
-You got the family picture, now let's go
+You got the family picture, you can see it later in journal when you finish this game
 => END

@@ -56,7 +56,7 @@ texture_pressed = ExtResource("3_vns2p")
 texture_hover = ExtResource("3_vns2p")
 stretch_mode = 5
 script = ExtResource("5_i7mtl")
-target_scene = "uid://d12b7dltc6vb6"
+target_scene = "uid://62yov0j5nmjr"
 click_sound = ExtResource("6_22o1t")
 
 [node name="Label" type="Label" parent="TextureButton" unique_id=1853245922]

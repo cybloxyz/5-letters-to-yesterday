@@ -13,6 +13,7 @@ config_version=5
 config/name="Five Letters to Yesterday"
 run/main_scene="uid://bnpgbbgg4dt56"
 config/features=PackedStringArray("4.7", "GL Compatibility")
+boot_splash/image="uid://cyjw83egpdo5c"
 config/icon="res://icon.svg"
 
 [autoload]

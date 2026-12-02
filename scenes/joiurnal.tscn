@@ -299,32 +299,42 @@ label_settings = SubResource("LabelSettings_pui1t")
 [node name="notes1" type="Node2D" parent="." unique_id=1976230396]
 
 [node name="picture" type="Sprite2D" parent="notes1" unique_id=473873331]
-position = Vector2(711, 544.00006)
+position = Vector2(686, 353)
 rotation = -0.21293014
 scale = Vector2(0.8, 0.8)
 texture = ExtResource("11_hpkkt")
 
 [node name="Label" type="Label" parent="notes1" unique_id=1614469473]
-offset_left = 246.0
-offset_top = 173.0
-offset_right = 690.0
-offset_bottom = 500.0
-text = "The Kitchen, Late Afternoon
+offset_left = 230.0
+offset_top = 169.0
+offset_right = 933.0
+offset_bottom = 667.0
+theme_override_colors/font_color = Color(0.387262, 0.20042923, 0.14490122, 1)
+theme_override_fonts/font = ExtResource("7_3ltib")
+text = "this recipe is for my only and lovely granddaughter
 
-Pommeline stood at the oven again today 
-with her nose against the glass, 
-watching my apple pie. 
-Her cheeks went pink from the heat. 
-I laughed at her and said
+Grandma's Apple Pie
 
- \"When your hands are big enough for the rolling pin, 
-I'll teach you the whole recipe.\"
+Ingredients:
+1 double pie crust (top and bottom)
+5 to 6 apples, peeled and sliced thin
+1/2 cup brown sugar
+2 tablespoons white sugar
+1 tablespoon flour
+1 teaspoon cinnamon
+1 tablespoon lemon juice
+2 tablespoons butter, cut into small pieces
+1 egg, beaten, for brushing the top
 
-She nodded so hard her hair bounced. 
-I love this girl more than all the cinnamon in my cupboard. 
-I'll keep an eye on her, and this kitchen 
-will be here whenever she wants it."
-label_settings = SubResource("LabelSettings_pui1t")
+Steps:
+Heat the oven to 200°C (400°F).
+Mix the apples with both sugars, flour, cinnamon, and lemon juice.
+Press one crust into the pie dish. Pour in the apples and dot with butter.
+Cover with the second crust, pinch the edges, 
+and cut a few small slits on top.
+Brush with the beaten egg.
+Bake for 45 to 50 minutes, until golden and bubbling.
+Let it cool a little before slicing. "
 
 [node name="notes2" type="Node2D" parent="." unique_id=1607620583]
 visible = false

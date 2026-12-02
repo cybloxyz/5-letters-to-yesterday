@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://62yov0j5nmjr"]
+
+[ext_resource type="Texture2D" uid="uid://cyjw83egpdo5c" path="res://assets/Tak berjudul79_20261130170537.png" id="1_7ao36"]
+[ext_resource type="Script" uid="uid://bg0th46dhld8y" path="res://scenes/howto.gd" id="1_41317"]
+[ext_resource type="LabelSettings" uid="uid://cs0u2x4bjks4h" path="res://augie.tres" id="2_41317"]
+
+[node name="howto" type="Node2D" unique_id=627149795]
+script = ExtResource("1_41317")
+next_scene = "uid://d12b7dltc6vb6"
+
+[node name="latar" type="Sprite2D" parent="." unique_id=1107407986]
+position = Vector2(601, 324)
+texture = ExtResource("1_7ao36")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1354251728]
+offset_right = 1195.0
+offset_bottom = 688.0
+color = Color(0, 0, 0, 0.52156866)
+
+[node name="Label" type="Label" parent="." unique_id=2115754947]
+offset_left = -251.0
+offset_top = 30.0
+offset_right = 1406.0
+offset_bottom = 675.0
+text = "how to play:
+
+use [arrows] to move 
+you can go [up, down, left, right]
+
+click anywhere on screen to continue the dialogue
+
+use [E] to interact with items, npc and door
+
+use ghostlight icon on the top right corner 
+to turn on the light when it is dark
+"
+label_settings = ExtResource("2_41317")
+horizontal_alignment = 1
