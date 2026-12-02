@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://ccybwherqkytm" path="res://scenes/recipe.gd" id="1_36pb1"]
 [ext_resource type="Texture2D" uid="uid://c0ewnhr8j446t" path="res://assets/Cuplikan layar dari 2026-11-22 12-42-30.png" id="2_ix7lq"]
-[ext_resource type="Texture2D" uid="uid://d3x2pi6mgq3qj" path="res://assets/DEMO_Cozy_UI_Pack_doboui/Buttons/Round/RoundButton1_white.png" id="3_q0ils"]
+[ext_resource type="Texture2D" uid="uid://c1l5ck85y40c6" path="res://assets/DEMO_Cozy_UI_Pack_doboui/Buttons/Round/RoundButton1_white.png" id="3_q0ils"]
 [ext_resource type="Texture2D" uid="uid://c82687ev54h88" path="res://assets/20Free_icons/Apple_Icon.png" id="4_5fq61"]
 [ext_resource type="Texture2D" uid="uid://d0lgqeee2rn1v" path="res://assets/20Free_icons/Egg_Icon.png" id="5_jmvwi"]
 [ext_resource type="Texture2D" uid="uid://d0lbwf3aoaodr" path="res://assets/20Free_icons/Loaf_Icon.png" id="6_g7fck"]
@@ -12,7 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://jbrl3xbqqsa" path="res://assets/20Free_icons/Blueberry_Icon.png" id="10_ku1fh"]
 [ext_resource type="Texture2D" uid="uid://cko5krxwl2rlu" path="res://assets/20Free_icons/Mushroom_Icon copy.png" id="11_ia3sn"]
 [ext_resource type="Texture2D" uid="uid://dwp06k6lymudw" path="res://assets/20Free_icons/Nut_Icon.png" id="12_glc0b"]
-[ext_resource type="Texture2D" uid="uid://b5qbi3tdsetwo" path="res://assets/DEMO_Cozy_UI_Pack_doboui/Containers/Containers/NoteContainerSimple.png" id="13_d7tpt"]
+[ext_resource type="Texture2D" uid="uid://dh3b8cbqij4fl" path="res://assets/DEMO_Cozy_UI_Pack_doboui/Containers/Containers/NoteContainerSimple.png" id="13_d7tpt"]
 [ext_resource type="LabelSettings" uid="uid://87guh2bvr4nx" path="res://au2.tres" id="14_36pb1"]
 [ext_resource type="FontFile" uid="uid://bt5bvgx6kavjq" path="res://assets/fonts/augiepixel.ttf" id="15_ix7lq"]
 

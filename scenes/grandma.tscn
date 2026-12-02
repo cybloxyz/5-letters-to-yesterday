@@ -2149,17 +2149,6 @@ shape = SubResource("RectangleShape2D_v2ny7")
 position = Vector2(522, 237)
 shape = SubResource("RectangleShape2D_jx84c")
 
-[node name="CharacterBody2D" parent="." unique_id=713031607 instance=ExtResource("5_lbv4p")]
-position = Vector2(390.00003, 26.000004)
-
-[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=956607868]
-position = Vector2(174.2857, 378.5714)
-zoom = Vector2(1.35, 1.35)
-limit_left = 0
-limit_top = -285
-limit_right = 875
-limit_bottom = 650
-
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1126772206]
 
 [node name="Area2D" type="Area2D" parent="StaticBody2D" unique_id=961349727 groups=["NPC"]]
@@ -2178,3 +2167,14 @@ shape = SubResource("CapsuleShape2D_pui1t")
 position = Vector2(363, 23)
 scale = Vector2(0.28, 0.28)
 texture = ExtResource("8_jx84c")
+
+[node name="CharacterBody2D" parent="." unique_id=713031607 instance=ExtResource("5_lbv4p")]
+position = Vector2(390.00003, 26.000004)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=956607868]
+position = Vector2(174.2857, 378.5714)
+zoom = Vector2(1.35, 1.35)
+limit_left = 0
+limit_top = -285
+limit_right = 875
+limit_bottom = 650
