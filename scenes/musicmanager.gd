@@ -18,7 +18,7 @@ const BGM_C = preload("res://assets/music/Whispering Woods.ogg")
 const KELOMPOK_A = ["intro_menu.tscn", "Intro.tscn", "intro_2.tscn", "intro_3.tscn", "intro_4.tscn", "key.tscn"]
 
 # 3. Daftar scene untuk BGM B
-const KELOMPOK_B = ["Main.tscn", "scene_1.tscn", "scene_2.tscn", "scene_3.tscn", "grandma.tscn", "grandmapie.tscn", "grandma_2.tscn", "picnic.tscn", "recipe.tscn"]
+const KELOMPOK_B = ["Main.tscn", "scene_1.tscn", "scene_2.tscn", "scene_3.tscn", "grandma.tscn", "grandmapie.tscn", "grandma_2.tscn", "picnic.tscn", "recipe.tscn", "garden.tscn", "joiurnal.tscn"]
 
 func _ready() -> void:
 	pemutar_musik = AudioStreamPlayer.new()

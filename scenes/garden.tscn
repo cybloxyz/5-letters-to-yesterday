@@ -21,7 +21,15 @@
 [ext_resource type="Script" uid="uid://ccceq6cc64atu" path="res://scenes/dilog.gd" id="17_6x48w"]
 [ext_resource type="Resource" uid="uid://mcxocte4qg5o" path="res://mama.dialogue" id="17_21fhi"]
 [ext_resource type="Resource" uid="uid://drjwvlbyppndw" path="res://dad.dialogue" id="17_js7m7"]
+[ext_resource type="Texture2D" uid="uid://dqkib40lx8lc0" path="res://assets/other assets/Tak berjudul84_20261202115527.png" id="17_vlubd"]
+[ext_resource type="Texture2D" uid="uid://bbc6o2yvb16vs" path="res://assets/other assets/Tak berjudul84_20261202115448.png" id="18_c4msi"]
 [ext_resource type="Resource" uid="uid://dmhm2rk38f5rl" path="res://mom.dialogue" id="18_j2bb5"]
+[ext_resource type="Texture2D" uid="uid://cewqgbrypufvh" path="res://assets/other assets/Tak berjudul84_20261202115514.png" id="19_llbuk"]
+[ext_resource type="Texture2D" uid="uid://bcg361eomcyeo" path="res://assets/other assets/Tak berjudul82_20261202113346.png" id="19_o0dgr"]
+[ext_resource type="Texture2D" uid="uid://bs4ek0xn5dlb3" path="res://assets/other assets/Tak berjudul84_20261202115602.png" id="20_fr55t"]
+[ext_resource type="Texture2D" uid="uid://cbg37q7n16plm" path="res://assets/other assets/Tak berjudul82_20261202113323.png" id="20_wuoq8"]
+[ext_resource type="Texture2D" uid="uid://bwrrsd2yb2tr5" path="res://assets/other assets/Tak berjudul82_20261202113612.png" id="21_eqdcu"]
+[ext_resource type="Texture2D" uid="uid://c76c30a5oslm5" path="res://assets/other assets/Tak berjudul82_20261202113633.png" id="22_iawwd"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_6x48w"]
 texture = ExtResource("2_wiw1g")
@@ -2236,12 +2244,52 @@ sources/0 = SubResource("TileSetAtlasSource_d0o5p")
 [sub_resource type="CircleShape2D" id="CircleShape2D_pui1t"]
 radius = 22.0
 
+[sub_resource type="SpriteFrames" id="SpriteFrames_qkxju"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("17_vlubd")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_c4msi")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_llbuk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_fr55t")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 2.0
+}]
+
 [sub_resource type="CircleShape2D" id="CircleShape2D_qkxju"]
 radius = 143.12582
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_pui1t"]
 radius = 92.0
 height = 320.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_pui1t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("19_o0dgr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_wuoq8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("21_eqdcu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_iawwd")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 2.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_r88j4"]
 size = Vector2(55, 733)
@@ -3078,7 +3126,11 @@ texture = ExtResource("16_js7m7")
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1729336837]
 position = Vector2(4981, 542)
 
-[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=1229987668]
+[node name="Sprite2D" type="AnimatedSprite2D" parent="StaticBody2D" unique_id=1978311162]
+position = Vector2(-11.9999695, 34.00006)
+scale = Vector2(0.72, 0.72)
+sprite_frames = SubResource("SpriteFrames_qkxju")
+frame_progress = 0.046160795
 
 [node name="Area2D" type="Area2D" parent="StaticBody2D" unique_id=644753230 groups=["NPC"]]
 script = ExtResource("7_v6x8h")
@@ -3094,8 +3146,6 @@ shape = SubResource("CapsuleShape2D_pui1t")
 [node name="StaticBody2D2" type="StaticBody2D" parent="." unique_id=994457211]
 position = Vector2(4593, 228)
 
-[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D2" unique_id=525749224]
-
 [node name="Area2D" type="Area2D" parent="StaticBody2D2" unique_id=151149051 groups=["NPC"]]
 script = ExtResource("7_v6x8h")
 file_dialog = ExtResource("17_21fhi")
@@ -3106,6 +3156,12 @@ shape = SubResource("CircleShape2D_qkxju")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D2" unique_id=2005211491]
 position = Vector2(-4, 52)
 shape = SubResource("CapsuleShape2D_pui1t")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="StaticBody2D2" unique_id=1819211771]
+position = Vector2(-2.9999998, 50.999996)
+scale = Vector2(0.65, 0.65)
+sprite_frames = SubResource("SpriteFrames_pui1t")
+frame_progress = 0.8433144
 
 [node name="Area2D2" type="Area2D" parent="." unique_id=1962791700 groups=["aim"]]
 position = Vector2(3852, 1747)

@@ -1,5 +1,9 @@
 ~ start
 Pommeline: hey, get up..
 Pommeline: everything will be okay, trust me..
-do get_tree().call_group("minime", "mainkan_animasi", "default")
+do get_tree().call_group("minime", "mainkan_animasi", "up")
+- give her the key
+	do SceneTransition.change_scene("res://scenes/ending.tscn")
+- give her the journal paper
+	do SceneTransition.change_scene("res://scenes/ending.tscn")
 => END

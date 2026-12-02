@@ -15,9 +15,11 @@ Catatan 3: Isi kertas ketiga...
 => END
 
 ~ kertas_4
-Catatan 4: Isi kertas keempat...
+Pommeline: this is..our last family picture..
+Pommeline: we are look so happy here
+Pommeline: i will keep it
 => END
 
 ~ paper_terkumpul
-Karakter: Semua kertas sudah terbaca! Pintu keluar pasti sudah terbuka.
+You got the family picture, now let's go
 => END

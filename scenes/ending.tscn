@@ -1,12 +1,84 @@
 [gd_scene format=3 uid="uid://c5kth1243kc4b"]
 
+[ext_resource type="Script" uid="uid://1snpdlkwiun2" path="res://scenes/ending.gd" id="1_2x1jc"]
+[ext_resource type="Texture2D" uid="uid://njatp6ptbacc" path="res://assets/other assets/Tak berjudul79_20261130153130.png" id="1_fyrdv"]
+[ext_resource type="FontFile" uid="uid://bt5bvgx6kavjq" path="res://assets/fonts/augiepixel.ttf" id="2_2x1jc"]
+
+[sub_resource type="Animation" id="Animation_nfmnx"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ending:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(46, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_qa3ag"]
+resource_name = "end"
+length = 5.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("ending:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 5),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector2(46, 545), Vector2(46, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_5amew"]
+_data = {
+&"RESET": SubResource("Animation_nfmnx"),
+&"end": SubResource("Animation_qa3ag")
+}
+
 [node name="ending" type="Node2D" unique_id=1460372706]
+script = ExtResource("1_2x1jc")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=563841741]
 offset_right = 1171.0
 offset_bottom = 669.0
 color = Color(0, 0, 0, 1)
 
-[node name="Label" type="Label" parent="." unique_id=2071849935]
-offset_right = 40.0
-offset_bottom = 23.0
+[node name="ending" type="Node2D" parent="." unique_id=1174156107]
+position = Vector2(46, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="ending" unique_id=1891689083]
+position = Vector2(572, 285.00003)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_fyrdv")
+
+[node name="Label" type="Label" parent="ending" unique_id=2071849935]
+offset_left = -577.0
+offset_top = 281.0
+offset_right = 1666.0
+offset_bottom = 586.0
+theme_override_fonts/font = ExtResource("2_2x1jc")
+theme_override_font_sizes/font_size = 18
+text = "\"A girl who finds the strength to rise again 
+after discovering fragments of her late family’s journals.\"
+
+producer:
+nafisa nailal husna
+
+programmer&artist:
+nafisa nailal husna
+
+editor, music&design:
+nafisa nailal husna
+
+font:
+jame gam hackclub augie font"
+horizontal_alignment = 1
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=2087693901]
+libraries/ = SubResource("AnimationLibrary_5amew")

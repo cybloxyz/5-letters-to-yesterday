@@ -2234,7 +2234,7 @@ position = Vector2(1018, 15)
 shape = SubResource("CircleShape2D_qkxju")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=860854459]
-position = Vector2(452, 392)
+position = Vector2(399, 393)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("9_r02jg")
 region_enabled = true

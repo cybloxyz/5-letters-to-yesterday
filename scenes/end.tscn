@@ -6,6 +6,7 @@
 [ext_resource type="Texture2D" uid="uid://cnfoce0auvcx2" path="res://assets/tiles/Tileset_48x48_16.png" id="4_sf0ys"]
 [ext_resource type="Script" uid="uid://dtqkadkwpxeg7" path="res://scenes/pintu.gd" id="5_stj65"]
 [ext_resource type="Texture2D" uid="uid://cwrby4yduk74n" path="res://assets/tiles/Cuplikan layar dari 2026-11-22 15-41-34.png" id="6_8cwnd"]
+[ext_resource type="Script" uid="uid://dbg2j7ybamme4" path="res://scenes/minime.gd" id="8_8cwnd"]
 [ext_resource type="Texture2D" uid="uid://bhxoqbtkrrd84" path="res://assets/Tak berjudul62_20261122085240.png" id="8_sf0ys"]
 [ext_resource type="Texture2D" uid="uid://c3gdggja022ef" path="res://assets/Tak berjudul62_20261122085247.png" id="9_stj65"]
 [ext_resource type="PackedScene" uid="uid://dfl13ldhve2dh" path="res://scenes/Player.tscn" id="10_6tafp"]
@@ -2153,7 +2154,7 @@ animations = [{
 "texture": ExtResource("12_wrlrt")
 }],
 "loop": 0,
-"name": &"default",
+"name": &"up",
 "speed": 3.0
 }]
 
@@ -2179,7 +2180,6 @@ fill_to = Vector2(0.5, 0)
 script = ExtResource("1_sf0ys")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=2105908103]
-visible = false
 color = Color(0.04534746, 0.045347676, 0.06621085, 1)
 
 [node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=834697273]
@@ -2214,12 +2214,14 @@ limit_right = 1149
 limit_bottom = 650
 position_smoothing_enabled = true
 
-[node name="minime" type="StaticBody2D" parent="." unique_id=1484535053]
+[node name="minime" type="StaticBody2D" parent="." unique_id=1484535053 groups=["minime"]]
+script = ExtResource("8_8cwnd")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="minime" unique_id=38152468]
 position = Vector2(1075.0001, 562.00006)
 scale = Vector2(0.2, 0.2)
 sprite_frames = SubResource("SpriteFrames_pui1t")
+animation = &"up"
 frame = 3
 frame_progress = 1.0
 
@@ -2239,9 +2241,9 @@ shape = SubResource("CapsuleShape2D_08bal")
 position = Vector2(1068, 555)
 scale = Vector2(2.9017882, 3.4139616)
 color = Color(0.4140607, 0.23767063, 0.13655266, 1)
-energy = 0.5
+energy = 0.6
 texture = SubResource("GradientTexture2D_6tafp")
-texture_scale = 1.8
+texture_scale = 2.61
 
 [connection signal="area_entered" from="Pintu" to="Player" method="_on_area_2d_area_entered"]
 [connection signal="area_exited" from="Pintu" to="Player" method="_on_area_2d_area_exited"]

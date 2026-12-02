@@ -1,0 +1,378 @@
+[gd_scene format=3 uid="uid://bjab8lcp8ucyu"]
+
+[ext_resource type="Script" uid="uid://dsmmkg8y67o22" path="res://scenes/joiurnal.gd" id="1_3ltib"]
+[ext_resource type="Texture2D" uid="uid://cyjw83egpdo5c" path="res://assets/Tak berjudul79_20261130170537.png" id="1_shp13"]
+[ext_resource type="Texture2D" uid="uid://bej8inxsl1ntw" path="res://assets/Tak berjudul86_20261202122644.png" id="2_allhj"]
+[ext_resource type="Texture2D" uid="uid://dpxuqwj1g2dnv" path="res://assets/other assets/Cuplikan_layar_dari_2026-11-30_16-28-01-removebg-preview.png" id="3_lhr5u"]
+[ext_resource type="Texture2D" uid="uid://dqmc2s0mxrjpp" path="res://assets/other assets/Cuplikan_layar_dari_2026-11-30_16-28-35-removebg-preview.png" id="4_smc6l"]
+[ext_resource type="Script" uid="uid://pxrkscf4t08n" path="res://scenes/journey.gd" id="5_311hd"]
+[ext_resource type="AudioStream" uid="uid://cekgrlkub1085" path="res://assets/Sound Effects/cozy_fx_3.ogg" id="6_xxj11"]
+[ext_resource type="FontFile" uid="uid://bt5bvgx6kavjq" path="res://assets/fonts/augiepixel.ttf" id="7_3ltib"]
+[ext_resource type="Texture2D" uid="uid://bpb0n1gprp3l7" path="res://assets/Tak berjudul86_20261202123000.png" id="8_311hd"]
+[ext_resource type="Texture2D" uid="uid://c82687ev54h88" path="res://assets/20Free_icons/Apple_Icon.png" id="10_pegx3"]
+[ext_resource type="Texture2D" uid="uid://0sl8g5jufdsp" path="res://assets/pie.png" id="11_hpkkt"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_pui1t"]
+font = ExtResource("7_3ltib")
+font_size = 18
+font_color = Color(0.4199119, 0.23642623, 0.08978731, 1)
+
+[node name="joiurnal" type="Node2D" unique_id=31790406]
+script = ExtResource("1_3ltib")
+
+[node name="latar" type="Sprite2D" parent="." unique_id=672558938]
+position = Vector2(601, 324)
+texture = ExtResource("1_shp13")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=5904131]
+offset_right = 1195.0
+offset_bottom = 688.0
+color = Color(0, 0, 0, 0.30588236)
+
+[node name="TextureButton" type="TextureButton" parent="." unique_id=1387636857]
+custom_minimum_size = Vector2(80, 80)
+offset_left = 816.0
+offset_top = 42.0
+offset_right = 1058.0
+offset_bottom = 147.0
+toggle_mode = true
+texture_normal = ExtResource("3_lhr5u")
+texture_pressed = ExtResource("4_smc6l")
+texture_hover = ExtResource("4_smc6l")
+stretch_mode = 5
+script = ExtResource("5_311hd")
+click_sound = ExtResource("6_xxj11")
+
+[node name="Label" type="Label" parent="TextureButton" unique_id=1222033250]
+layout_mode = 0
+offset_left = 51.0
+offset_top = 31.0
+offset_right = 198.0
+offset_bottom = 89.0
+theme_override_fonts/font = ExtResource("7_3ltib")
+theme_override_font_sizes/font_size = 48
+text = "notes 1"
+
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=211775307]
+custom_minimum_size = Vector2(80, 80)
+offset_left = 817.0
+offset_top = 133.0
+offset_right = 1059.0
+offset_bottom = 238.0
+toggle_mode = true
+texture_normal = ExtResource("3_lhr5u")
+texture_pressed = ExtResource("4_smc6l")
+texture_hover = ExtResource("4_smc6l")
+stretch_mode = 5
+script = ExtResource("5_311hd")
+click_sound = ExtResource("6_xxj11")
+
+[node name="Label" type="Label" parent="TextureButton2" unique_id=324017563]
+layout_mode = 0
+offset_left = 51.0
+offset_top = 31.0
+offset_right = 198.0
+offset_bottom = 89.0
+theme_override_fonts/font = ExtResource("7_3ltib")
+theme_override_font_sizes/font_size = 48
+text = "notes 2"
+
+[node name="TextureButton3" type="TextureButton" parent="." unique_id=1927874918]
+custom_minimum_size = Vector2(80, 80)
+offset_left = 818.0
+offset_top = 228.0
+offset_right = 1060.0
+offset_bottom = 333.0
+toggle_mode = true
+texture_normal = ExtResource("3_lhr5u")
+texture_pressed = ExtResource("4_smc6l")
+texture_hover = ExtResource("4_smc6l")
+stretch_mode = 5
+script = ExtResource("5_311hd")
+click_sound = ExtResource("6_xxj11")
+
+[node name="Label" type="Label" parent="TextureButton3" unique_id=1594550296]
+layout_mode = 0
+offset_left = 51.0
+offset_top = 31.0
+offset_right = 198.0
+offset_bottom = 89.0
+theme_override_fonts/font = ExtResource("7_3ltib")
+theme_override_font_sizes/font_size = 48
+text = "notes 3"
+
+[node name="TextureButton4" type="TextureButton" parent="." unique_id=129641366]
+custom_minimum_size = Vector2(80, 80)
+offset_left = 822.0
+offset_top = 321.0
+offset_right = 1064.0
+offset_bottom = 426.0
+toggle_mode = true
+texture_normal = ExtResource("3_lhr5u")
+texture_pressed = ExtResource("4_smc6l")
+texture_hover = ExtResource("4_smc6l")
+stretch_mode = 5
+script = ExtResource("5_311hd")
+click_sound = ExtResource("6_xxj11")
+
+[node name="Label" type="Label" parent="TextureButton4" unique_id=1617737845]
+layout_mode = 0
+offset_left = 51.0
+offset_top = 31.0
+offset_right = 198.0
+offset_bottom = 89.0
+theme_override_fonts/font = ExtResource("7_3ltib")
+theme_override_font_sizes/font_size = 48
+text = "notes 4"
+
+[node name="TextureButton5" type="TextureButton" parent="." unique_id=1489350724]
+custom_minimum_size = Vector2(80, 80)
+offset_left = 822.0
+offset_top = 414.0
+offset_right = 1064.0
+offset_bottom = 519.0
+toggle_mode = true
+texture_normal = ExtResource("3_lhr5u")
+texture_pressed = ExtResource("4_smc6l")
+texture_hover = ExtResource("4_smc6l")
+stretch_mode = 5
+script = ExtResource("5_311hd")
+click_sound = ExtResource("6_xxj11")
+
+[node name="Label" type="Label" parent="TextureButton5" unique_id=722143341]
+layout_mode = 0
+offset_left = 51.0
+offset_top = 31.0
+offset_right = 198.0
+offset_bottom = 89.0
+theme_override_fonts/font = ExtResource("7_3ltib")
+theme_override_font_sizes/font_size = 48
+text = "notes 5"
+
+[node name="TextureButton6" type="TextureButton" parent="." unique_id=1061084549]
+custom_minimum_size = Vector2(80, 80)
+offset_left = 826.0
+offset_top = 503.0
+offset_right = 1068.0
+offset_bottom = 608.0
+toggle_mode = true
+texture_normal = ExtResource("3_lhr5u")
+texture_pressed = ExtResource("4_smc6l")
+texture_hover = ExtResource("4_smc6l")
+stretch_mode = 5
+script = ExtResource("5_311hd")
+click_sound = ExtResource("6_xxj11")
+
+[node name="Label" type="Label" parent="TextureButton6" unique_id=827671420]
+layout_mode = 0
+offset_left = 49.0
+offset_top = 31.0
+offset_right = 197.0
+offset_bottom = 89.0
+theme_override_fonts/font = ExtResource("7_3ltib")
+theme_override_font_sizes/font_size = 42
+text = "my notes"
+
+[node name="TextureButton7" type="TextureButton" parent="." unique_id=1140613614]
+custom_minimum_size = Vector2(80, 80)
+offset_left = 17.0
+offset_top = 12.0
+offset_right = 205.0
+offset_bottom = 110.0
+toggle_mode = true
+texture_normal = ExtResource("3_lhr5u")
+texture_pressed = ExtResource("4_smc6l")
+texture_hover = ExtResource("4_smc6l")
+stretch_mode = 5
+script = ExtResource("5_311hd")
+target_scene = "uid://bnpgbbgg4dt56"
+click_sound = ExtResource("6_xxj11")
+
+[node name="Label" type="Label" parent="TextureButton7" unique_id=1721711819]
+layout_mode = 0
+offset_left = 50.0
+offset_top = 24.0
+offset_right = 197.0
+offset_bottom = 82.0
+theme_override_fonts/font = ExtResource("7_3ltib")
+theme_override_font_sizes/font_size = 48
+text = "back"
+
+[node name="paper" type="Sprite2D" parent="." unique_id=879882304]
+position = Vector2(457.5, 419.375)
+scale = Vector2(0.58612806, 0.5560884)
+texture = ExtResource("8_311hd")
+
+[node name="notes4" type="Node2D" parent="." unique_id=356736931]
+visible = false
+
+[node name="picture" type="Sprite2D" parent="notes4" unique_id=1357073465]
+position = Vector2(694, 479.00006)
+rotation = -0.21293014
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_allhj")
+
+[node name="Label" type="Label" parent="notes4" unique_id=1770932166]
+offset_left = 246.0
+offset_top = 173.0
+offset_right = 690.0
+offset_bottom = 500.0
+text = "Dining Table, The Night Before the Trip
+
+Mama's Handwriting:
+Basket's packed! I put in Pommeline's red checkered blanket 
+and a thermos of warm tea. 
+We leave early tomorrow for her
+ favorite orchard. She's going to be thrilled to 
+pick apples right off the tree.
+
+Papa's Handwriting:
+Tank is full, camera is charged. 
+I'm going to take 
+a hundred photos of Pommelinein the orchard. 
+Go to sleep, kiddo. 
+Tomorrow's the big day."
+label_settings = SubResource("LabelSettings_pui1t")
+
+[node name="notes5" type="Node2D" parent="." unique_id=826794286]
+visible = false
+
+[node name="picture" type="Sprite2D" parent="notes5" unique_id=1376895534]
+position = Vector2(653.00006, 200.99997)
+rotation = -0.21293014
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("10_pegx3")
+
+[node name="Label" type="Label" parent="notes5" unique_id=516619068]
+offset_left = 246.0
+offset_top = 173.0
+offset_right = 690.0
+offset_bottom = 500.0
+text = "Old Sketchbook, Childhood
+
+Today I ate TWO slices of Grandma's apple pie!! 
+It was so yummy and warm. 
+Mom and Dad said tomorrow we're going on a picnic 
+at the big apple orchard to pick the reddest apples!
+
+I love apples and apple pie and picnics and Grandma and Mon and Dad! 
+I hope tomorrow comes fast!!!"
+label_settings = SubResource("LabelSettings_pui1t")
+
+[node name="notes6" type="Node2D" parent="." unique_id=1986427632]
+visible = false
+
+[node name="picture" type="Sprite2D" parent="notes6" unique_id=241900455]
+position = Vector2(199, 425)
+rotation = -0.21293014
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("10_pegx3")
+
+[node name="Label" type="Label" parent="notes6" unique_id=536071932]
+offset_left = 244.0
+offset_top = 172.0
+offset_right = 707.0
+offset_bottom = 631.0
+text = "Bonus Letter: Epilogue, Today
+
+The Favorite Apple Orchard, Morning
+
+After the accident, I felt stuck in yesterday. 
+It felt unfair, all those promises cut off halfway. 
+a recipe nobody taught me, 
+a picnic basket that never got opened, 
+a trip that never reached the orchard.
+
+The days after were quiet and heavy. 
+Then I found the letters and the memories again, 
+and I finally understood something. 
+Grandma, Mom, and Dad never broke their promises. 
+Their love kept me going, and it's the reason I'm standing here.
+
+This morning I made myself walk outside. 
+I'm carrying a basket with a slice of apple pie I baked myself, 
+and I'm heading to our orchard. 
+
+Promises kept."
+label_settings = SubResource("LabelSettings_pui1t")
+
+[node name="notes1" type="Node2D" parent="." unique_id=1976230396]
+
+[node name="picture" type="Sprite2D" parent="notes1" unique_id=473873331]
+position = Vector2(711, 544.00006)
+rotation = -0.21293014
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("11_hpkkt")
+
+[node name="Label" type="Label" parent="notes1" unique_id=1614469473]
+offset_left = 246.0
+offset_top = 173.0
+offset_right = 690.0
+offset_bottom = 500.0
+text = "The Kitchen, Late Afternoon
+
+Pommeline stood at the oven again today 
+with her nose against the glass, 
+watching my apple pie. 
+Her cheeks went pink from the heat. 
+I laughed at her and said
+
+ \"When your hands are big enough for the rolling pin, 
+I'll teach you the whole recipe.\"
+
+She nodded so hard her hair bounced. 
+I love this girl more than all the cinnamon in my cupboard. 
+I'll keep an eye on her, and this kitchen 
+will be here whenever she wants it."
+label_settings = SubResource("LabelSettings_pui1t")
+
+[node name="notes2" type="Node2D" parent="." unique_id=1607620583]
+visible = false
+
+[node name="picture" type="Sprite2D" parent="notes2" unique_id=12678467]
+position = Vector2(711, 544.00006)
+rotation = -0.21293014
+scale = Vector2(0.8, 0.8)
+
+[node name="Label" type="Label" parent="notes2" unique_id=67175070]
+offset_left = 246.0
+offset_top = 173.0
+offset_right = 690.0
+offset_bottom = 500.0
+text = "Hospital Waiting Room, Late Night
+
+My hands won't stop shaking. I'm going to be a father tonight. 
+For nine months i've been practicing how to hold a baby
+ with a pillow, and Mama caught me 
+at it and laughed so hard she had to sit down.
+
+Little one, I promise I'll protect you, 
+hold your hand, 
+and be the safe place you can always come home to."
+label_settings = SubResource("LabelSettings_pui1t")
+
+[node name="notes3" type="Node2D" parent="." unique_id=1921721795]
+visible = false
+
+[node name="picture" type="Sprite2D" parent="notes3" unique_id=1296728956]
+position = Vector2(711, 544.00006)
+rotation = -0.21293014
+scale = Vector2(0.8, 0.8)
+
+[node name="Label" type="Label" parent="notes3" unique_id=1212148542]
+offset_left = 246.0
+offset_top = 173.0
+offset_right = 690.0
+offset_bottom = 500.0
+text = "Bedroom, Early Morning
+
+Your first cry was the best sound I've ever heard. 
+When the nurse put you on my chest, the pain just went away. 
+You grabbed my finger and held on tight.
+
+I promise to be there for the small things, 
+a picnic under a big tree, 
+braiding your hair in the morning, 
+listening to your stories at bedtime. 
+Welcome, my little sunshine."
+label_settings = SubResource("LabelSettings_pui1t")

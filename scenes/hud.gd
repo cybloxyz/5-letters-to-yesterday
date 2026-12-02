@@ -4,7 +4,7 @@ extends CanvasLayer
 @onready var btn_2: TextureButton = $TextureButton2
 
 # Daftar nama scene yang TIDAK menampilkan HUD (sesuaikan dengan nama file .tscn Anda)
-var daftar_scene_sembunyi = ["intro_menu", "intro_3", "into", "intro_2", "intro_key"]
+var daftar_scene_sembunyi = ["intro_menu", "intro_3", "intro", "intro_2", "intro_key", "ending", "recipe", "joiurnal"]
 
 # Status lampu untuk toggle (nyala/mati)
 var lampu_menyala: bool = false

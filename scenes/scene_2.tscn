@@ -14,6 +14,7 @@
 [ext_resource type="Texture2D" uid="uid://ddqnu0hk14x7n" path="res://assets/Tak berjudul67_20261123173057.png" id="11_vlvxn"]
 [ext_resource type="PackedScene" uid="uid://dfl13ldhve2dh" path="res://scenes/Player.tscn" id="12_a3h35"]
 [ext_resource type="Texture2D" uid="uid://ct3hp7xrtys4r" path="res://assets/lb.png" id="14_4xuhb"]
+[ext_resource type="Texture2D" uid="uid://bej8inxsl1ntw" path="res://assets/Tak berjudul86_20261202122644.png" id="15_nbtma"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_yun4j"]
 texture = ExtResource("1_02v7m")
@@ -2413,3 +2414,14 @@ limit_top = -280
 limit_right = 1149
 limit_bottom = 650
 position_smoothing_enabled = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=327353805]
+offset_right = 1183.0
+offset_bottom = 667.0
+color = Color(0, 0, 0, 0.69411767)
+
+[node name="Sprite2D12" type="Sprite2D" parent="." unique_id=916549864]
+position = Vector2(589.00006, 376.99997)
+rotation = -0.10646509
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("15_nbtma")

@@ -4,10 +4,12 @@
 [ext_resource type="Script" uid="uid://bufdeao22w3pc" path="res://scenes/intro_menu.gd" id="1_i7mtl"]
 [ext_resource type="Texture2D" uid="uid://dpxuqwj1g2dnv" path="res://assets/other assets/Cuplikan_layar_dari_2026-11-30_16-28-01-removebg-preview.png" id="2_gx0xj"]
 [ext_resource type="Texture2D" uid="uid://dqmc2s0mxrjpp" path="res://assets/other assets/Cuplikan_layar_dari_2026-11-30_16-28-35-removebg-preview.png" id="3_vns2p"]
-[ext_resource type="Script" uid="uid://cc8wxgsfe1mwk" path="res://scenes/button.gd" id="4_i7mtl"]
 [ext_resource type="FontFile" uid="uid://bt5bvgx6kavjq" path="res://assets/fonts/augiepixel.ttf" id="5_gx0xj"]
 [ext_resource type="Script" uid="uid://dc3crjqer2cjq" path="res://button.gd" id="5_i7mtl"]
 [ext_resource type="AudioStream" uid="uid://cekgrlkub1085" path="res://assets/Sound Effects/cozy_fx_3.ogg" id="6_22o1t"]
+[ext_resource type="Texture2D" uid="uid://cyjw83egpdo5c" path="res://assets/Tak berjudul79_20261130170537.png" id="8_ccmsk"]
+[ext_resource type="Texture2D" uid="uid://njatp6ptbacc" path="res://assets/other assets/Tak berjudul79_20261130153130.png" id="9_u3yrv"]
+[ext_resource type="Texture2D" uid="uid://cd6qana7mr3xa" path="res://assets/Tak berjudul86_20261202122516.png" id="10_w7kr8"]
 
 [sub_resource type="Gradient" id="Gradient_22o1t"]
 colors = PackedColorArray(1, 1, 1, 1, 0, 0, 0, 1)
@@ -23,16 +25,31 @@ fill_to = Vector2(0.5, 0)
 [node name="MainMenu" type="Node2D" unique_id=43457373]
 script = ExtResource("1_i7mtl")
 
-[node name="TakBerjudul7920261130153104" type="Sprite2D" parent="." unique_id=15432091]
+[node name="HalamanTamat" type="Node2D" parent="." unique_id=1071060137]
+
+[node name="Sprite2D2" type="Sprite2D" parent="HalamanTamat" unique_id=84505707]
+position = Vector2(614, 325)
+texture = ExtResource("8_ccmsk")
+
+[node name="Sprite2D" type="Sprite2D" parent="HalamanTamat" unique_id=454605594]
+position = Vector2(612, 327)
+texture = ExtResource("9_u3yrv")
+
+[node name="Sprite2D3" type="Sprite2D" parent="HalamanTamat" unique_id=65084276]
+position = Vector2(417, 520)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("10_w7kr8")
+
+[node name="HalamanAwal" type="Sprite2D" parent="." unique_id=15432091]
 position = Vector2(614, 325)
 texture = ExtResource("1_8nejy")
 
 [node name="TextureButton" type="TextureButton" parent="." unique_id=1503477176]
 custom_minimum_size = Vector2(80, 80)
-offset_left = 665.0
-offset_top = 285.0
-offset_right = 944.0
-offset_bottom = 416.0
+offset_left = 675.0
+offset_top = 310.0
+offset_right = 954.0
+offset_bottom = 441.0
 toggle_mode = true
 texture_normal = ExtResource("2_gx0xj")
 texture_pressed = ExtResource("3_vns2p")
@@ -52,25 +69,27 @@ theme_override_fonts/font = ExtResource("5_gx0xj")
 theme_override_font_sizes/font_size = 60
 text = "START"
 
-[node name="TextureButton2" type="TextureButton" parent="." unique_id=1238807956]
+[node name="TextureButton2" type="TextureButton" parent="." unique_id=612654417]
 custom_minimum_size = Vector2(80, 80)
-offset_left = 658.0
-offset_top = 418.0
-offset_right = 950.0
-offset_bottom = 549.0
+offset_left = 682.0
+offset_top = 439.0
+offset_right = 961.0
+offset_bottom = 570.0
 toggle_mode = true
 texture_normal = ExtResource("2_gx0xj")
 texture_pressed = ExtResource("3_vns2p")
 texture_hover = ExtResource("3_vns2p")
 stretch_mode = 5
-script = ExtResource("4_i7mtl")
+script = ExtResource("5_i7mtl")
+target_scene = "uid://bjab8lcp8ucyu"
+click_sound = ExtResource("6_22o1t")
 
-[node name="Label" type="Label" parent="TextureButton2" unique_id=723710536]
+[node name="Label" type="Label" parent="TextureButton2" unique_id=1604948258]
 layout_mode = 0
-offset_left = 55.0
-offset_top = 35.0
-offset_right = 236.0
-offset_bottom = 93.0
+offset_left = 51.0
+offset_top = 38.0
+offset_right = 232.0
+offset_bottom = 96.0
 theme_override_fonts/font = ExtResource("5_gx0xj")
 theme_override_font_sizes/font_size = 60
 text = "Journal"

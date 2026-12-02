@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=18
+type="Resource"
+uid="uid://bk27pqcxuqtsy"
+path="res://.godot/imported/fam.dialogue-f9bfc00040dd315f55164c634c724153.tres"
+
+[deps]
+
+source_file="res://dialogue/fam.dialogue"
+dest_files=["res://.godot/imported/fam.dialogue-f9bfc00040dd315f55164c634c724153.tres"]
+
+[params]
+
+defaults=true
